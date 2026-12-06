@@ -55,7 +55,7 @@ export const HERO_COMPARISON: Array<{
       zh: ['表面张力外推到分子尺寸失真', '任何小团簇误差会等额平移所有更大能垒', '大气模型被迫改用纯经验拟合（如 Dunne 2016）'],
       en: ['Bulk surface tension breaks at < 1 nm', 'Small-cluster errors shift every larger barrier equally', 'Global models fell back to fitted parameterizations'],
     },
-    accent: 'border-rose-500/25 bg-rose-500/[0.06]',
+    accent: 'border-rose-700/25 bg-rose-700/[0.06] text-rose-800 dark:text-rose-300',
   },
   {
     title: { zh: '数值生灭动力学 (ACDC / ODE)', en: 'Numerical Birth–Death (ACDC)' },
@@ -68,7 +68,7 @@ export const HERO_COMPARISON: Array<{
       zh: ['需积分跨多个时间尺度窗口直到稳态', '气候模式只能查表或用神经网络代理（J-GAIN）', '无法直接读出封闭的速率控制度与灵敏度'],
       en: ['Requires stiff ODE integration to steady state', 'Too slow for direct GCM coupling without surrogates', 'No closed-form sensitivity breakdown'],
     },
-    accent: 'border-amber-500/25 bg-amber-500/[0.06]',
+    accent: 'border-slate-500/25 bg-slate-500/[0.07] text-slate-700 dark:text-slate-300',
   },
   {
     title: { zh: '本文：非谐量子化学 + 精确电阻电路', en: 'This Work: QC + Exact Resistor Circuit' },
@@ -81,7 +81,7 @@ export const HERO_COMPARISON: Array<{
       zh: ['零时间积分、零拟合参数，直算稳态 J 与 J*', '93/125 组 CLOUD 实验命中误差棒（中位对数偏差 +0.1）', '速率控制度 χ 直接指出哪颗团簇最值得提高量子化学精度'],
       en: ['Zero time integration, zero fitted parameters', 'Hits 93/125 CLOUD error bars (median log10 bias +0.1)', 'Degree of rate control χ pinpoints bottleneck clusters'],
     },
-    accent: 'border-sky-500/30 bg-sky-500/[0.09]',
+    accent: 'border-blue-700/30 bg-blue-700/[0.08] text-blue-800 dark:text-blue-300',
   },
 ]
 

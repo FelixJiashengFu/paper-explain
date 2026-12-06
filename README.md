@@ -1,6 +1,6 @@
-# Paper Explainer · 交互式论文精讲馆
+# Paper Explainer · 科学文献交互式精讲馆
 
-基于 **WebGL2 Liquid Glass UI**（真实液态玻璃光学折射与弹簧物理交互界面）打造的跨学科论文交互精讲仓库。每篇论文配备中文 / English 双语导读、KaTeX 公式推导、可调参数的实时物理求解器与可验证的原文数据表。
+基于 **WebGL2 Liquid Glass UI**（真实液态玻璃光学折射与弹簧物理交互界面）打造的跨学科论文交互精讲仓库。每篇论文配备中文 / English 双语导读、KaTeX 公式推导、浏览器端实时核验模型与可核查的原文统计数据表。
 
 在线访问：**https://felixjiashengfu.github.io/paper-explainer/**
 
@@ -10,6 +10,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 计算药物设计与分子对接<br>Molecular Docking & QA | **RaX-DT：面向自动化分子对接与可复现管线验证的开源平台**<br>*RaX-DT: An Open-Source Platform for Automated Molecular Docking Workflows and Reproducible Pipeline Validation* | Amir Hosein Ghavi, Bita Barazandeh Shirvan, ..., Mehran Beiraghi Toosi<br>ChemRxiv 2026 (`CC-BY 4.0` / `MIT`)<br>[DOI: 10.26434/chemrxiv.15009171/v2](https://doi.org/10.26434/chemrxiv.15009171/v2) | 五容器 Docker Compose 架构与零信任 DB 反查；5 步准备参数模拟器；60 Å 静默框偏移实验室（Fig. 3）；231 共晶验证漏斗、Table 1/2 与 Fisher 检验 ($p = 0.0124$) | [直接进入精讲](https://felixjiashengfu.github.io/paper-explainer/#/paper/rax-dt-docking) |
 | 统计力学 / 大气物理化学<br>Stat. Mech. & Aerosol Nucleation | **基于团簇热化学与精确 Becker-Döring 动力学的二元成核解析理论**<br>*Binary Nucleation from Cluster Thermochemistry with Exact Becker-Döring Kinetics* | Haide Wu, Roope Halonen (Nanjing University)<br>ChemRxiv 2026 (`CC-BY 4.0`)<br>[DOI: 10.26434/chemrxiv.15013333/v1](https://doi.org/10.26434/chemrxiv.15013333/v1) | 6 步串联–并联电阻网 + Y-Δ 化简实时求解；内嵌 Table S1（25 个 $\text{H}_2\text{SO}_4$–$\text{NH}_3$ 团簇 × 5 个温度）；非谐修正 vs 谐振 vs Dunne 拟合对比；速率控制度 $\chi$ 与含损失成核定理 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explainer/#/paper/binary-nucleation-circuit) |
 
 ---
@@ -18,7 +19,7 @@
 
 ```bash
 npm install
-npm test       # Vitest 单元测试（核对 Table S1、Eqs. 1–17、Fig. 1 & Fig. 5 数值）
+npm test       # Vitest 单元测试（核对 Table S1、Eqs. 1–17、Box Offset 与 Fisher Exact p-value）
 npm run build  # TypeScript 类型检查 + Vite 生产构建
 npm run dev    # 本地热更新开发预览
 ```
@@ -33,17 +34,14 @@ paper-explainer/
 ├── src/
 │   ├── components/
 │   │   ├── liquid-glass/          # WebGL2 Liquid Glass UI（原样引入，未改动内部渲染器）
-│   │   ├── AtmosphericBackdrop.tsx# 为玻璃折射提供真实 DOM 梯度与等压线层次
+│   │   ├── AtmosphericBackdrop.tsx# 建筑光学网格背景（真实 DOM 渐变 + 内联 SVG 坐标网格）
 │   │   ├── CollectionHub.tsx      # 论文合集索引首页
 │   │   ├── MathFormula.tsx        # KaTeX 公式排版组件
 │   │   └── TopGlassNav.tsx        # 顶部玻璃导航栏（中英切换 / 深浅色切换）
 │   ├── data/papers.ts             # 收录论文注册表
 │   └── papers/
-│       └── binary-nucleation-circuit/
-│           ├── data/thermochemistry.ts  # 原文 Table S1 (25 团簇×5 温度) 与 Table S2
-│           ├── engine/nucleationSolver.ts # 精确 6 步电阻网、星-三角变换、χ 与斜率计算
-│           ├── engine/nucleationSolver.test.ts
-│           └── components/        # 7 个交互精讲模块
+│       ├── rax-dt-docking/        # 论文 02：RaX-DT 分子对接管线验证
+│       └── binary-nucleation-circuit/ # 论文 01：二元成核电阻电路解析理论
 └── README.md
 ```
 
@@ -51,5 +49,5 @@ paper-explainer/
 
 ## 致谢与许可 · Attribution & Licenses
 
-- 收录论文 *Binary Nucleation from Cluster Thermochemistry with Exact Becker-Döring Kinetics* 遵循原作者的 **CC-BY 4.0** 许可（Haide Wu & Roope Halonen, 2026）。
+- 收录论文均严格遵循原作者的 **CC-BY 4.0** 许可与各自源码许可（RaX-DT 源码为 MIT）。
 - 本站界面采用 [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs)（`bilalgursen/liquid-glass`，MIT 许可），并完整保留其 WebGL2 光学常量与物理弹簧参数。

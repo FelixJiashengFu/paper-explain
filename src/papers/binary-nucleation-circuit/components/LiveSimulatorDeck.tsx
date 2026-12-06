@@ -59,7 +59,7 @@ export function LiveSimulatorDeck({
 
   return (
     <section id="sec-simulator" className="scroll-mt-24">
-      <GlassCard blur={6} tint={isDark ? 0.58 : 0.78} className="rounded-[30px] p-6 sm:p-8">
+      <GlassCard blur={6} tint={isDark ? 0.64 : 0.78} className="rounded-[28px] p-6 sm:p-8">
         <div className="flex flex-col gap-6">
           {/* Header & Presets */}
           <div className="flex flex-wrap items-start justify-between gap-4">

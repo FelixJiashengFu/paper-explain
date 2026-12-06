@@ -45,7 +45,7 @@ export function ResistorCircuitExplorer({
 
   return (
     <section id="sec-circuit" className="scroll-mt-24">
-      <GlassCard blur={5} tint={isDark ? 0.56 : 0.76} className="rounded-[30px] p-6 sm:p-8">
+      <GlassCard blur={6} tint={isDark ? 0.64 : 0.78} className="rounded-[28px] p-6 sm:p-8">
         <div className="flex flex-col gap-6">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="space-y-1.5">

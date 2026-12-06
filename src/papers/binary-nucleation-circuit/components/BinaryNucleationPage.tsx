@@ -51,7 +51,7 @@ export function BinaryNucleationPage({ lang, isDark }: { lang: Lang; isDark: boo
       {/* Desktop Floating Glass Outline Rail */}
       <aside className="hidden w-52 shrink-0 xl:block">
         <div className="sticky top-22">
-          <GlassCard blur={5} tint={isDark ? 0.54 : 0.72} className="rounded-[24px] p-3">
+          <GlassCard blur={6} tint={isDark ? 0.64 : 0.78} className="rounded-[24px] p-3">
             <div className="mb-2 px-2.5 font-mono-tech text-[11px] font-semibold tracking-wider text-slate-500 uppercase dark:text-slate-400">
               {lang === 'zh' ? '章节导览' : 'Sections'}
             </div>
@@ -68,7 +68,7 @@ export function BinaryNucleationPage({ lang, isDark }: { lang: Lang; isDark: boo
                     }}
                     className={`rounded-xl px-2.5 py-1.5 text-xs font-medium transition-colors ${
                       active
-                        ? 'bg-sky-600 text-white shadow-sm'
+                        ? 'bg-slate-900 text-white shadow-sm dark:bg-blue-600'
                         : 'text-slate-700 hover:bg-black/[0.05] dark:text-slate-300 dark:hover:bg-white/[0.08]'
                     }`}
                   >

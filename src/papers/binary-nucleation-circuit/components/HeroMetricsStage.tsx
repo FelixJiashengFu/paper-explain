@@ -1,34 +1,8 @@
-import { Check, Copy, ExternalLink, Sparkles } from 'lucide-react'
-import { useState, type CSSProperties } from 'react'
+import { Check, Copy, ExternalLink, Terminal } from 'lucide-react'
+import { useState } from 'react'
 import { GlassBadge, GlassButton, GlassCard } from '@/components/liquid-glass'
 import type { Lang } from '@/data/papers'
 import { BIBTEX_CITATION, HERO_COMPARISON, PAPER_META } from '../content/copy'
-
-const VAPOR_STRIP = ['#0284c7', '#f59e0b', '#14b8a6', '#38bdf8', '#fb923c', '#0ea5e9']
-
-function VaporRibbon({ shift, seconds, reverse = false }: { shift: number; seconds: number; reverse?: boolean }) {
-  const items = [...VAPOR_STRIP, ...VAPOR_STRIP].map((_, i) => VAPOR_STRIP[(i + shift) % VAPOR_STRIP.length])
-  return (
-    <div
-      data-glass-marquee=""
-      className="flex w-max"
-      style={
-        {
-          '--glass-marquee-duration': `${seconds}s`,
-          animationDirection: reverse ? 'reverse' : undefined,
-        } as CSSProperties
-      }
-    >
-      {[0, 1].map((half) => (
-        <div key={half} className="flex gap-4 pr-4">
-          {items.map((bg, idx) => (
-            <span key={idx} className="h-9 w-24 shrink-0 rounded-full opacity-55" style={{ background: bg }} />
-          ))}
-        </div>
-      ))}
-    </div>
-  )
-}
 
 export function HeroMetricsStage({ lang, isDark }: { lang: Lang; isDark: boolean }) {
   const [copied, setCopied] = useState(false)
@@ -68,27 +42,18 @@ export function HeroMetricsStage({ lang, isDark }: { lang: Lang; isDark: boolean
 
   return (
     <section id="sec-hero" className="relative flex scroll-mt-24 flex-col gap-6">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-8 flex flex-col gap-3 overflow-hidden opacity-30 dark:opacity-25"
-      >
-        <VaporRibbon shift={0} seconds={42} />
-        <VaporRibbon shift={3} seconds={50} reverse />
-      </div>
-
       <GlassCard
-        live
-        blur={6}
-        tint={isDark ? 0.56 : 0.74}
-        className="relative rounded-[32px] p-6 sm:p-10"
+        blur={7}
+        tint={isDark ? 0.64 : 0.78}
+        className="relative rounded-[28px] p-6 sm:p-10"
       >
-        <GlassBadge className="absolute -top-3 right-6 bg-sky-600 text-white">
+        <GlassBadge className="absolute -top-3 right-6 bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-950">
           CC-BY
         </GlassBadge>
 
         <div className="flex flex-col gap-5">
-          <div className="flex flex-wrap items-center gap-2.5 text-xs font-medium text-sky-800 dark:text-sky-300">
-            <Sparkles className="size-3.5" />
+          <div className="flex flex-wrap items-center gap-2.5 font-mono-tech text-[11px] font-semibold tracking-wider text-slate-600 uppercase dark:text-slate-400">
+            <Terminal className="size-3.5 text-blue-700 dark:text-blue-400" />
             <span>ChemRxiv Preprint · {PAPER_META.date}</span>
             <span>·</span>
             <span>{PAPER_META.grant}</span>
@@ -168,9 +133,9 @@ export function HeroMetricsStage({ lang, isDark }: { lang: Lang; isDark: boolean
         {HERO_COMPARISON.map((col, idx) => (
           <GlassCard
             key={idx}
-            blur={4}
-            tint={isDark ? 0.56 : 0.74}
-            className="flex flex-col justify-between gap-4 rounded-[26px] p-5"
+            blur={5}
+            tint={isDark ? 0.64 : 0.78}
+            className="flex flex-col justify-between gap-4 rounded-[24px] p-5"
           >
             <div className="space-y-2.5">
               <div className="flex items-center justify-between gap-2">

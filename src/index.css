@@ -9,7 +9,7 @@
     --font-serif: "Instrument Serif", "Noto Serif SC", Georgia, serif;
     --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-    --surface-page: #edf3f8;
+    --surface-page: #f3f5f8;
     --surface-ink: #0f172a;
     --surface-muted: #475569;
     color-scheme: light;
@@ -17,7 +17,7 @@
 
   .dark,
   [data-theme="dark"] {
-    --surface-page: #070d17;
+    --surface-page: #080a0f;
     --surface-ink: #f1f5f9;
     --surface-muted: #94a3b8;
     color-scheme: dark;

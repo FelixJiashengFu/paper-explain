@@ -27,8 +27,8 @@ export function TopGlassNav({
     <header className="sticky top-0 z-40 px-4 pt-3 pb-2 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <GlassCard
-          blur={6}
-          tint={isDark ? 0.56 : 0.72}
+          blur={7}
+          tint={isDark ? 0.64 : 0.78}
           className="flex flex-wrap items-center justify-between gap-3 rounded-full px-3.5 py-2 sm:px-5"
         >
           <div className="flex min-w-0 items-center gap-2.5">
@@ -48,22 +48,22 @@ export function TopGlassNav({
                 onClick={() => onNavigate('/')}
                 className="flex cursor-pointer items-center gap-2.5 rounded-full px-1 py-0.5 text-left outline-none focus-visible:ring-2 focus-visible:ring-[#3291FF]"
               >
-                <span className="flex size-8 items-center justify-center rounded-full bg-sky-600/15 text-sky-700 dark:bg-sky-400/20 dark:text-sky-300">
+                <span className="flex size-8 items-center justify-center rounded-full border border-slate-900/12 bg-slate-900/8 text-slate-900 dark:border-white/15 dark:bg-white/10 dark:text-slate-100">
                   <BookOpen className="size-4" />
                 </span>
                 <span className="flex flex-col leading-tight">
-                  <span className="text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+                  <span className="text-sm font-semibold tracking-tight text-slate-950 dark:text-slate-100">
                     Paper Explainer
                   </span>
                   <span className="text-[11px] text-slate-600 dark:text-slate-400">
-                    {lang === 'zh' ? '交互式论文精讲馆 · Liquid Glass' : 'Interactive Paper Atlas · Liquid Glass'}
+                    {lang === 'zh' ? '交互式科研文献精讲库' : 'Interactive Research Paper Archive'}
                   </span>
                 </span>
               </button>
             )}
 
             {isPaperPage && paperShortTitle && (
-              <span className="hidden truncate text-xs font-medium text-slate-600 md:inline dark:text-slate-300">
+              <span className="hidden truncate text-xs font-medium text-slate-600 md:inline dark:text-slate-400">
                 / {paperShortTitle}
               </span>
             )}
