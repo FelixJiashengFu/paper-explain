@@ -10,6 +10,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 形式化验证与医疗 AI<br>Formal Verification & Medical AI | **MedLean：在多模态大模型时代复兴形式化医疗验证作为安全世界模型**<br>*MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs* | Zhihao Tang, Chao Li, Jun Zhao (Tsinghua & JD Health)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.06157v1](https://arxiv.org/abs/2612.06157) | 可交互三值 $(\top, \bot, \mathrm{unk})$ Lean 4 内核沙盒（Appendix B.1–B.3 与 Eq. 4 一票否决）；1,029→1,861 规则与 Z3 107,338 组合等价审计；428 例多癌种评测与 Astra 职责下降图；50 对防刷分测试 & 23 条定理目录 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explainer/#/paper/medlean-safety-world-model) |
 | 计算药物设计与分子对接<br>Molecular Docking & QA | **RaX-DT：面向自动化分子对接与可复现管线验证的开源平台**<br>*RaX-DT: An Open-Source Platform for Automated Molecular Docking Workflows and Reproducible Pipeline Validation* | Amir Hosein Ghavi, Bita Barazandeh Shirvan, ..., Mehran Beiraghi Toosi<br>ChemRxiv 2026 (`CC-BY 4.0` / `MIT`)<br>[DOI: 10.26434/chemrxiv.15009171/v2](https://doi.org/10.26434/chemrxiv.15009171/v2) | 五容器 Docker Compose 架构与零信任 DB 反查；5 步准备参数模拟器；60 Å 静默框偏移实验室（Fig. 3）；231 共晶验证漏斗、Table 1/2 与 Fisher 检验 ($p = 0.0124$) | [直接进入精讲](https://felixjiashengfu.github.io/paper-explainer/#/paper/rax-dt-docking) |
 | 统计力学 / 大气物理化学<br>Stat. Mech. & Aerosol Nucleation | **基于团簇热化学与精确 Becker-Döring 动力学的二元成核解析理论**<br>*Binary Nucleation from Cluster Thermochemistry with Exact Becker-Döring Kinetics* | Haide Wu, Roope Halonen (Nanjing University)<br>ChemRxiv 2026 (`CC-BY 4.0`)<br>[DOI: 10.26434/chemrxiv.15013333/v1](https://doi.org/10.26434/chemrxiv.15013333/v1) | 6 步串联–并联电阻网 + Y-Δ 化简实时求解；内嵌 Table S1（25 个 $\text{H}_2\text{SO}_4$–$\text{NH}_3$ 团簇 × 5 个温度）；非谐修正 vs 谐振 vs Dunne 拟合对比；速率控制度 $\chi$ 与含损失成核定理 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explainer/#/paper/binary-nucleation-circuit) |
 
@@ -19,7 +20,7 @@
 
 ```bash
 npm install
-npm test       # Vitest 单元测试（核对 Table S1、Eqs. 1–17、Box Offset 与 Fisher Exact p-value）
+npm test       # Vitest 单元测试（核对 MedLean 三值内核、Table S1、Eqs. 1–17、Box Offset 与 Fisher Exact p-value）
 npm run build  # TypeScript 类型检查 + Vite 生产构建
 npm run dev    # 本地热更新开发预览
 ```
@@ -40,6 +41,7 @@ paper-explainer/
 │   │   └── TopGlassNav.tsx        # 顶部玻璃导航栏（中英切换 / 深浅色切换）
 │   ├── data/papers.ts             # 收录论文注册表
 │   └── papers/
+│       ├── medlean-safety-world-model/ # 论文 03：MedLean Lean 4 安全世界模型
 │       ├── rax-dt-docking/        # 论文 02：RaX-DT 分子对接管线验证
 │       └── binary-nucleation-circuit/ # 论文 01：二元成核电阻电路解析理论
 └── README.md

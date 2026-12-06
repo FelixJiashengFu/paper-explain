@@ -4,6 +4,7 @@ import { CollectionHub } from '@/components/CollectionHub'
 import { TopGlassNav } from '@/components/TopGlassNav'
 import { PAPER_CATALOG, type Lang } from '@/data/papers'
 import { BinaryNucleationPage } from '@/papers/binary-nucleation-circuit/components/BinaryNucleationPage'
+import { MedLeanPage } from '@/papers/medlean-safety-world-model/components/MedLeanPage'
 import { RaxDtPage } from '@/papers/rax-dt-docking/components/RaxDtPage'
 
 function readRouteFromHash(): string {
@@ -74,7 +75,9 @@ export function App() {
         paperShortTitle={activePaper ? activePaper.title[lang] : undefined}
       />
 
-      {activePaper?.slug === 'binary-nucleation-circuit' ? (
+      {activePaper?.slug === 'medlean-safety-world-model' ? (
+        <MedLeanPage lang={lang} isDark={isDark} />
+      ) : activePaper?.slug === 'binary-nucleation-circuit' ? (
         <BinaryNucleationPage lang={lang} isDark={isDark} />
       ) : activePaper?.slug === 'rax-dt-docking' ? (
         <RaxDtPage lang={lang} isDark={isDark} />

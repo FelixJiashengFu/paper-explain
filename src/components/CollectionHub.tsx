@@ -26,7 +26,7 @@ export interface CollectionHubProps {
   onOpenPaper: (slug: string) => void
 }
 
-type CategoryFilter = 'all' | 'drug-discovery' | 'stat-mech'
+type CategoryFilter = 'all' | 'formal-ai' | 'drug-discovery' | 'stat-mech'
 
 export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps) {
   const [query, setQuery] = useState('')
@@ -100,6 +100,7 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
                     <div>├── components/liquid-glass/  # 36 verbatim WebGL2 files</div>
                     <div>├── data/papers.ts            # Catalog metadata</div>
                     <div>└── papers/</div>
+                    <div>    ├── medlean-safety-world-model/ # Paper 03 (QED)</div>
                     <div>    ├── rax-dt-docking/       # Paper 02 (Docking QA)</div>
                     <div>    └── binary-nucleation-circuit/ # Paper 01</div>
                   </div>
@@ -133,6 +134,7 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
           onValueChange={setCategory}
           options={[
             { value: 'all', label: lang === 'zh' ? `全部 (${PAPER_CATALOG.length})` : `All (${PAPER_CATALOG.length})` },
+            { value: 'formal-ai', label: lang === 'zh' ? '形式化与医疗 AI' : 'Formal Med. AI' },
             { value: 'drug-discovery', label: lang === 'zh' ? '分子对接与管线' : 'Docking & QA' },
             { value: 'stat-mech', label: lang === 'zh' ? '统计力学与成核' : 'Stat. Mech.' },
           ]}
