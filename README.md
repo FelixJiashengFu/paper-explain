@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-3-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="3 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-4-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="4 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-17%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-31%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -165,6 +165,7 @@
 | 形式化验证与医疗 AI<br>Formal Verification & Medical AI | **MedLean：在多模态大模型时代复兴形式化医疗验证作为安全世界模型**<br>*MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs* | Zhihao Tang, Chao Li, Jun Zhao (Tsinghua & JD Health)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.06157v1](https://arxiv.org/abs/2612.06157) | 可交互三值 $(\top, \bot, \mathrm{unk})$ Lean 4 内核沙盒（Appendix B.1–B.3 与 Eq. 4 一票否决）；1,029→1,861 规则与 Z3 107,338 组合等价审计；428 例多癌种评测与 Astra 职责下降图；50 对防刷分测试 & 23 条定理目录 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/medlean-safety-world-model) |
 | 计算药物设计与分子对接<br>Molecular Docking & QA | **RaX-DT：面向自动化分子对接与可复现管线验证的开源平台**<br>*RaX-DT: An Open-Source Platform for Automated Molecular Docking Workflows and Reproducible Pipeline Validation* | Amir Hosein Ghavi, Bita Barazandeh Shirvan, ..., Mehran Beiraghi Toosi<br>ChemRxiv 2026 (`CC-BY 4.0` / `MIT`)<br>[DOI: 10.26434/chemrxiv.15009171/v2](https://doi.org/10.26434/chemrxiv.15009171/v2) | 五容器 Docker Compose 架构与零信任 DB 反查；5 步准备参数模拟器；60 Å 静默框偏移实验室（Fig. 3）；231 共晶验证漏斗、Table 1/2 与 Fisher 检验 ($p = 0.0124$) | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/rax-dt-docking) |
 | 统计力学 / 大气物理化学<br>Stat. Mech. & Aerosol Nucleation | **基于团簇热化学与精确 Becker-Döring 动力学的二元成核解析理论**<br>*Binary Nucleation from Cluster Thermochemistry with Exact Becker-Döring Kinetics* | Haide Wu, Roope Halonen (Nanjing University)<br>ChemRxiv 2026 (`CC-BY 4.0`)<br>[DOI: 10.26434/chemrxiv.15013333/v1](https://doi.org/10.26434/chemrxiv.15013333/v1) | 6 步串联–并联电阻网 + Y-Δ 化简实时求解；内嵌 Table S1（25 个 $\text{H}_2\text{SO}_4$–$\text{NH}_3$ 团簇 × 5 个温度）；非谐修正 vs 谐振 vs Dunne 拟合对比；速率控制度 $\chi$ 与含损失成核定理 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/binary-nucleation-circuit) |
+| 聚合物生成建模与分子模拟<br>Polymer Generative Modeling | **LigninPAGE：面向原子模拟的群体感知木质素集成生成建模**<br>*LigninPAGE: Population-Aware Generative Modeling of Lignin Ensembles for Atomistic Simulations* | Anthony Val Camposano, Hampus Gummesson Svensson, Karl Löwenmark, Aleksandar Y. Mehandzhiyski, Igor Zozoulenko (Linköping University · AI4S AB · WWSC)<br>ChemRxiv 2026 (`CC-BY 4.0`)<br>[DOI: 10.26434/chemrxiv.15008225/v2](https://doi.org/10.26434/chemrxiv.15008225/v2) | 可交互群体奖励实验室：Eq. (4)–(5) 有界奖励与轻/中/重三组分子量机制实时收敛到 Table 1 目标；9 项群体描述符容差对照；Table 2 多样性（N = 100 → 100,000）与 17× 加速；六原料迁移雷达、计数 Tanimoto 小工具与 MD 体系参数 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/ligninpage-generative-ensembles) |
 
 ---
 
@@ -203,6 +204,7 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── ligninpage-generative-ensembles/  # 群体感知木质素集成生成（LigninPAGE）
 │       ├── medlean-safety-world-model/
 │       ├── rax-dt-docking/
 │       └── binary-nucleation-circuit/
@@ -262,7 +264,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 4 个测试文件共 17 项断言（模块契约 + 3 篇论文求解/内核/统计测试） |
+| `npm test` | 运行 Vitest 全量单测 | 5 个测试文件共 31 项断言（模块契约 + 4 篇论文求解/内核/统计测试） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
