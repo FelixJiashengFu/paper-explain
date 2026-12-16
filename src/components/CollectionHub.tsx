@@ -18,7 +18,8 @@ import {
   GlassDialogTrigger,
 } from '@/components/liquid-glass/glass-dialog'
 import { GlassInput } from '@/components/liquid-glass/glass-input'
-import { PAPER_CATALOG, type Lang } from '@/data/papers'
+import { GlassSelect } from '@/components/liquid-glass/glass-select'
+import { PAPER_CATALOG, PAPER_CATEGORIES, type Lang } from '@/data/papers'
 
 export interface CollectionHubProps {
   lang: Lang
@@ -26,11 +27,9 @@ export interface CollectionHubProps {
   onOpenPaper: (slug: string) => void
 }
 
-type CategoryFilter = 'all' | 'formal-ai' | 'drug-discovery' | 'stat-mech'
-
 export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps) {
   const [query, setQuery] = useState('')
-  const [category, setCategory] = useState<CategoryFilter>('all')
+  const [category, setCategory] = useState<string>('all')
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -42,10 +41,42 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
         paper.title.en.toLowerCase().includes(q) ||
         paper.authors.toLowerCase().includes(q) ||
         paper.summary[lang].toLowerCase().includes(q) ||
-        paper.doi.toLowerCase().includes(q)
+        paper.doi.toLowerCase().includes(q) ||
+        paper.venue.toLowerCase().includes(q) ||
+        paper.slug.toLowerCase().includes(q) ||
+        paper.categoryLabel.zh.toLowerCase().includes(q) ||
+        paper.categoryLabel.en.toLowerCase().includes(q)
       )
     })
   }, [query, category, lang])
+
+  const tabOptions = useMemo(
+    () => [
+      {
+        value: 'all',
+        label: lang === 'zh' ? `全部 (${PAPER_CATALOG.length})` : `All (${PAPER_CATALOG.length})`,
+      },
+      ...PAPER_CATEGORIES.map((cat) => ({
+        value: cat.value,
+        label: cat.shortLabel[lang],
+      })),
+    ],
+    [lang],
+  )
+
+  const selectOptions = useMemo(
+    () => [
+      {
+        value: 'all',
+        label: lang === 'zh' ? `全部领域 (${PAPER_CATALOG.length})` : `All Fields (${PAPER_CATALOG.length})`,
+      },
+      ...PAPER_CATEGORIES.map((cat) => ({
+        value: cat.value,
+        label: `${cat.shortLabel[lang]} (${cat.count})`,
+      })),
+    ],
+    [lang],
+  )
 
   return (
     <main className="mx-auto flex w-full max-w-6xl flex-col gap-9 px-4 pt-6 pb-20 sm:px-6">
@@ -88,21 +119,23 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
                     <Layers />
                   </GlassDialogIcon>
                   <GlassDialogTitle>
-                    {lang === 'zh' ? '模块化论文注册结构' : 'Modular Paper Registry'}
+                    {lang === 'zh' ? '插件化自动发现架构' : 'Auto-Discovered Paper Modules'}
                   </GlassDialogTitle>
                   <GlassDialogDescription>
                     {lang === 'zh'
-                      ? '每篇论文以独立模块存放在 src/papers/<slug>/ 下，并在 src/data/papers.ts 注册即可自动汇入目录。'
-                      : 'Add new paper modules under src/papers/<slug>/ and register metadata in src/data/papers.ts.'}
+                      ? '每篇论文只需在 src/papers/<slug>/index.ts 导出 paperModule，即可由 Vite 自动发现、按篇懒加载分包、自动生成学科分类与路由，无需改动 App.tsx 或 CollectionHub.tsx。'
+                      : 'Add a self-contained module exporting paperModule at src/papers/<slug>/index.ts. Catalog cards, discipline filters, and lazy hash routes are auto-discovered without editing App.tsx.'}
                   </GlassDialogDescription>
                   <div className="min-h-0 overflow-y-auto rounded-2xl border border-black/10 bg-black/[0.04] p-3.5 font-mono-tech text-xs leading-relaxed text-slate-800 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-200">
-                    <div>paper-explainer/src/</div>
-                    <div>├── components/liquid-glass/  # 36 verbatim WebGL2 files</div>
-                    <div>├── data/papers.ts            # Catalog metadata</div>
-                    <div>└── papers/</div>
-                    <div>    ├── medlean-safety-world-model/ # Paper 03 (QED)</div>
-                    <div>    ├── rax-dt-docking/       # Paper 02 (Docking QA)</div>
-                    <div>    └── binary-nucleation-circuit/ # Paper 01</div>
+                    <div>paper-explain/src/</div>
+                    <div>├── components/liquid-glass/     # Verbatim WebGL2 kit</div>
+                    <div>├── components/PaperWalkthroughShell.tsx</div>
+                    <div>├── data/paperTypes.ts &amp; papers.ts # import.meta.glob auto-registry</div>
+                    <div>└── papers/&lt;slug&gt;/</div>
+                    <div>    ├── index.ts                 # meta + lazy loadPage()</div>
+                    <div>    ├── data/                    # Verified tables &amp; copy</div>
+                    <div>    ├── engine/                  # Browser solver + Vitest</div>
+                    <div>    └── components/              # Interactive walkthrough sections</div>
                   </div>
                   <GlassDialogFooter>
                     <GlassDialogClose variant="solid">
@@ -114,7 +147,7 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
 
               <GlassButton asChild size="md" icon={<Github />} iconPosition="start">
                 <a
-                  href="https://github.com/FelixJiashengFu/paper-explainer"
+                  href="https://github.com/FelixJiashengFu/paper-explain"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -128,17 +161,24 @@ export function CollectionHub({ lang, isDark, onOpenPaper }: CollectionHubProps)
 
       {/* Filter & Search Bar */}
       <section className="flex flex-wrap items-center justify-between gap-4">
-        <GlassTabs<CategoryFilter>
-          aria-label={lang === 'zh' ? '论文领域筛选' : 'Filter papers by field'}
-          value={category}
-          onValueChange={setCategory}
-          options={[
-            { value: 'all', label: lang === 'zh' ? `全部 (${PAPER_CATALOG.length})` : `All (${PAPER_CATALOG.length})` },
-            { value: 'formal-ai', label: lang === 'zh' ? '形式化与医疗 AI' : 'Formal Med. AI' },
-            { value: 'drug-discovery', label: lang === 'zh' ? '分子对接与管线' : 'Docking & QA' },
-            { value: 'stat-mech', label: lang === 'zh' ? '统计力学与成核' : 'Stat. Mech.' },
-          ]}
-        />
+        {PAPER_CATEGORIES.length <= 5 ? (
+          <div className="max-w-full overflow-x-auto pb-0.5">
+            <GlassTabs<string>
+              aria-label={lang === 'zh' ? '论文领域筛选' : 'Filter papers by field'}
+              value={category}
+              onValueChange={setCategory}
+              options={tabOptions}
+            />
+          </div>
+        ) : (
+          <GlassSelect
+            label={<span className="sr-only">{lang === 'zh' ? '论文领域筛选' : 'Filter papers by field'}</span>}
+            value={category}
+            onValueChange={(next) => setCategory(next ?? 'all')}
+            options={selectOptions}
+            className="w-full sm:w-64"
+          />
+        )}
 
         <GlassInput
           size="md"

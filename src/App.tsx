@@ -1,16 +1,30 @@
-import { useEffect, useState } from 'react'
+import { Suspense, lazy, useEffect, useState, type ComponentType, type LazyExoticComponent } from 'react'
 import { AtmosphericBackdrop } from '@/components/AtmosphericBackdrop'
 import { CollectionHub } from '@/components/CollectionHub'
 import { TopGlassNav } from '@/components/TopGlassNav'
-import { PAPER_CATALOG, type Lang } from '@/data/papers'
-import { BinaryNucleationPage } from '@/papers/binary-nucleation-circuit/components/BinaryNucleationPage'
-import { MedLeanPage } from '@/papers/medlean-safety-world-model/components/MedLeanPage'
-import { RaxDtPage } from '@/papers/rax-dt-docking/components/RaxDtPage'
+import { GlassCard } from '@/components/liquid-glass'
+import { PAPER_CATALOG, PAPER_MODULES, type Lang, type PaperPageProps } from '@/data/papers'
+
+const LAZY_PAPER_PAGES = new Map<string, LazyExoticComponent<ComponentType<PaperPageProps>>>(
+  PAPER_MODULES.map((mod) => [mod.meta.slug, lazy(mod.loadPage)]),
+)
 
 function readRouteFromHash(): string {
   const hash = window.location.hash.replace(/^#/, '')
   if (!hash || !hash.startsWith('/')) return '/'
   return hash
+}
+
+function PaperLoadingFallback({ lang, isDark }: { lang: Lang; isDark: boolean }) {
+  return (
+    <div className="mx-auto max-w-4xl px-4 pt-12 pb-24 sm:px-6">
+      <GlassCard blur={6} tint={isDark ? 0.64 : 0.78} className="rounded-[28px] p-8 text-center">
+        <p className="font-mono-tech text-xs tracking-wider text-slate-600 uppercase dark:text-slate-300">
+          {lang === 'zh' ? '正在载入交互式精讲工作台…' : 'Loading interactive paper workbench…'}
+        </p>
+      </GlassCard>
+    </div>
+  )
 }
 
 export function App() {
@@ -61,6 +75,19 @@ export function App() {
     ? PAPER_CATALOG.find((p) => `/paper/${p.slug}` === route)
     : undefined
 
+  useEffect(() => {
+    if (activePaper) {
+      document.title = `${activePaper.title[lang]} · Paper Explainer`
+    } else {
+      document.title =
+        lang === 'zh'
+          ? 'Paper Explainer · 交互式论文精讲馆'
+          : 'Paper Explainer · Interactive Scientific Paper Archive'
+    }
+  }, [activePaper, lang])
+
+  const ActivePaperComponent = activePaper ? LAZY_PAPER_PAGES.get(activePaper.slug) : undefined
+
   return (
     <div className="relative min-h-screen">
       <AtmosphericBackdrop isDark={isDark} />
@@ -75,12 +102,10 @@ export function App() {
         paperShortTitle={activePaper ? activePaper.title[lang] : undefined}
       />
 
-      {activePaper?.slug === 'medlean-safety-world-model' ? (
-        <MedLeanPage lang={lang} isDark={isDark} />
-      ) : activePaper?.slug === 'binary-nucleation-circuit' ? (
-        <BinaryNucleationPage lang={lang} isDark={isDark} />
-      ) : activePaper?.slug === 'rax-dt-docking' ? (
-        <RaxDtPage lang={lang} isDark={isDark} />
+      {ActivePaperComponent ? (
+        <Suspense fallback={<PaperLoadingFallback lang={lang} isDark={isDark} />}>
+          <ActivePaperComponent lang={lang} isDark={isDark} />
+        </Suspense>
       ) : (
         <CollectionHub
           lang={lang}
