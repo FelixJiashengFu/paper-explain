@@ -1,8 +1,160 @@
+<div align="center">
+
 # Paper Explainer · 科学文献交互式精讲馆
 
-基于 **WebGL2 Liquid Glass UI**（真实液态玻璃光学折射与弹簧物理交互界面）打造的跨学科论文交互精讲仓库。每篇论文配备中文 / English 双语导读、KaTeX 公式推导、浏览器端实时核验模型与可核查的原文统计数据表。
+**将高密度学术论文重构为可验证、可推演、双语对照的 WebGL2 液态玻璃交互研究工作台**  
+*Bilingual Interactive Scientific Paper Workbenches with WebGL2 Liquid Glass Refraction, KaTeX & Live Verification Engines*
 
-在线访问：**https://felixjiashengfu.github.io/paper-explain/**
+<p>
+  <a href="https://felixjiashengfu.github.io/paper-explain/">
+    <img src="https://img.shields.io/badge/Live%20Site-felixjiashengfu.github.io-1d4ed8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Site" />
+  </a>
+  <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
+  </a>
+  <img src="https://img.shields.io/badge/Papers%20Included-3-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="3 Papers Included" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React-19-087ea4?style=flat-square&logo=react&logoColor=white" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-5.8-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
+  <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
+  <img src="https://img.shields.io/badge/Vitest-17%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+</p>
+
+<p>
+  <a href="https://felixjiashengfu.github.io/paper-explain/">在线体验 Live Demo</a> ·
+  <a href="#界面与交互实验台实拍--ui--workbench-showcase">界面实拍</a> ·
+  <a href="#已收录论文--included-papers">已收录论文</a> ·
+  <a href="#插件化自动发现架构--pluginized-architecture">插件化架构</a> ·
+  <a href="#三步新增一篇论文--add-a-paper-in-3-steps">新增论文</a> ·
+  <a href="#本地开发与校验--local-development--verification">本地开发</a> ·
+  <a href="#致谢与许可--attribution--licenses">致谢与许可</a>
+</p>
+
+<br />
+
+<a href="https://felixjiashengfu.github.io/paper-explain/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/hub-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./docs/assets/hub-light.png" />
+    <img src="./docs/assets/hub-light.png" alt="Paper Explainer Collection Hub with WebGL2 Liquid Glass UI" width="100%" />
+  </picture>
+</a>
+
+<sub>上方预览随系统深/浅色自动切换 · 点击直达 <a href="https://felixjiashengfu.github.io/paper-explain/">felixjiashengfu.github.io/paper-explain</a></sub>
+
+</div>
+
+---
+
+## 核心设计亮点 · Core Design Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>1. WebGL2 Liquid Glass 光学交互界面</h3>
+      <p>完整引入 <code>bilalgursen/liquid-glass</code>（36 个原样文件），搭配精密 SVG 建筑光学网格背景，实现真实 DOM 折射、透镜滑块、弹簧阻尼物理动效与中英文 / 深浅双主题无缝切换。</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>2. 浏览器端实时核验引擎与 Vitest 单测</h3>
+      <p>每篇论文不只是静态笔记，而是将原文核心算法与公式写进纯 TypeScript 求解器（三值 Lean 4 内核、60 Å 搜索框检测、6 步成核电阻网），并用 Vitest 直接对标原文数值与定理断言。</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>3. 严格实证对齐与 KaTeX 全公式推演</h3>
+      <p>所有正文叙述、数据表、边界条件与实验指标均逐条对照原始论文、附录与支撑材料核验；关键公式采用 KaTeX 0.16 原生排版，辅以自定义矢量图解与审读推导提示。</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>4. 零侵入插件化自动发现与按篇懒加载</h3>
+      <p>新增论文只需建立 <code>src/papers/&lt;slug&gt;/index.ts</code>，即可由 Vite <code>import.meta.glob</code> 自动收录进目录、聚合学科分类并拆分为独立异步 chunk，无需修改共享路由或主页代码。</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 界面与交互实验台实拍 · UI & Workbench Showcase
+
+### 双主题合集首页 · Light & Dark Mode Comparison
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://felixjiashengfu.github.io/paper-explain/">
+        <img src="./docs/assets/hub-light.png" alt="Collection Hub Light Theme" width="100%" />
+      </a>
+      <br />
+      <sub><strong>浅色光学工作台 (Light Theme)</strong> · 建筑坐标网格 + 高对比透明折射玻璃</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://felixjiashengfu.github.io/paper-explain/">
+        <img src="./docs/assets/hub-dark.png" alt="Collection Hub Dark Theme" width="100%" />
+      </a>
+      <br />
+      <sub><strong>深色光学工作台 (Dark Theme)</strong> · 夜间模式自适应色调与高光边缘折射</sub>
+    </td>
+  </tr>
+</table>
+
+### 已收录论文实时交互实验室 · Interactive Paper Workbenches
+
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <a href="https://felixjiashengfu.github.io/paper-explain/#/paper/medlean-safety-world-model">
+        <img src="./docs/assets/medlean-logic-lab.png" alt="MedLean 3-Valued Lean 4 Kernel Workbench" width="100%" />
+      </a>
+    </td>
+    <td width="42%" valign="top">
+      <h3>MedLean · 形式化医疗验证三值内核实验室</h3>
+      <p><em>Formal Verification &amp; Medical AI · arXiv:2612.06157v1</em></p>
+      <ul>
+        <li>实时推演三值逻辑 <code>(⊤, ⊥, unk)</code> 与 Eq. (4) 一票否决安全门控</li>
+        <li>一键切换 Appendix B.1 (<code>MLB-010</code>)、B.2 (<code>MLB-001</code>) 与 B.3 (<code>MLB-004</code>) 案例</li>
+        <li>对比二值默认漏洞（<code>unk ↦ ⊥</code> 导致 362 条盲放）与 ~1 ms 闭环修订</li>
+      </ul>
+      <p><a href="https://felixjiashengfu.github.io/paper-explain/#/paper/medlean-safety-world-model"><strong>→ 打开 MedLean 交互精讲页</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="58%" valign="middle">
+      <a href="https://felixjiashengfu.github.io/paper-explain/#/paper/rax-dt-docking">
+        <img src="./docs/assets/rax-dt-box-lab.png" alt="RaX-DT 60 Angstrom Silent Box-Placement Defect Lab" width="100%" />
+      </a>
+    </td>
+    <td width="42%" valign="top">
+      <h3>RaX-DT · 60 Å 静默框偏移缺陷实验室</h3>
+      <p><em>Molecular Docking &amp; QA · ChemRxiv 2026</em></p>
+      <ul>
+        <li>实时拖动对接框三维坐标 <code>(x, y, z)</code> 与半径 <code>R</code>，在 X–Y 投影上观察质心偏移</li>
+        <li>重现 GNINA 返回 <code>0.00 kcal/mol</code> 却显示“任务成功”的静默缺陷（Fig. 3）</li>
+        <li>联动开关“受体几何居中修复”，对比 231 共晶验证漏斗与 Fisher 精确检验</li>
+      </ul>
+      <p><a href="https://felixjiashengfu.github.io/paper-explain/#/paper/rax-dt-docking"><strong>→ 打开 RaX-DT 交互精讲页</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="58%" valign="middle">
+      <a href="https://felixjiashengfu.github.io/paper-explain/#/paper/binary-nucleation-circuit">
+        <img src="./docs/assets/binary-nucleation-lab.png" alt="Binary Nucleation Resistor Circuit & Table S1 Live Simulator" width="100%" />
+      </a>
+    </td>
+    <td width="42%" valign="top">
+      <h3>Binary Nucleation · 精确电阻网与 CLOUD 实时模拟器</h3>
+      <p><em>Stat. Mech. &amp; Aerosol Nucleation · ChemRxiv 2026</em></p>
+      <ul>
+        <li>内嵌原文 Table S1（25 个硫酸–氨团簇 × 5 温度），即时计算串联–并联等效阻力</li>
+        <li>调节温度 <code>T</code>、单体浓度与壁面清扫损失 <code>s₀</code>，观察 160 量级动态曲线与势垒变化</li>
+        <li>同步可视化非谐自由能修正、速率控制度 <code>χ</code> 与动力学成核定理偏移</li>
+      </ul>
+      <p><a href="https://felixjiashengfu.github.io/paper-explain/#/paper/binary-nucleation-circuit"><strong>→ 打开 Binary Nucleation 交互精讲页</strong></a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -16,48 +168,109 @@
 
 ---
 
-## 本地开发与校验 · Local Development & Verification
+## 插件化自动发现架构 · Pluginized Architecture
 
-```bash
-npm install
-npm test       # Vitest 单元测试（含模块契约校验 + 论文核验引擎）
-npm run build  # TypeScript 类型检查 + Vite 按篇懒加载生产构建
-npm run dev    # 本地热更新开发预览
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./docs/assets/architecture-light.svg" />
+    <img src="./docs/assets/architecture-light.svg" alt="Pluginized Auto-Discovery Architecture Diagram" width="100%" />
+  </picture>
+</p>
 
----
+- **零配置自动发现 (`src/data/papers.ts`)**：通过 Vite `import.meta.glob('../papers/*/index.ts', { eager: true })` 扫描所有论文插件，按 `addedAt ?? date` 倒序排列，并动态生成 `PAPER_CATEGORIES`。
+- **按篇懒加载分包 (`src/App.tsx`)**：在模块级映射表 `LAZY_PAPER_PAGES` 中以 `React.lazy(mod.loadPage)` 拆包加载每篇精讲工作台（`MedLeanPage`、`RaxDtPage`、`BinaryNucleationPage` 及 `KaTeX` 分别输出为独立异步 chunk），避免主包膨胀与切换语言/主题时重复挂载。
+- **自适应学科筛选器 (`src/components/CollectionHub.tsx`)**：当学科数量 $\le 5$ 时采用可横向滑动的 `GlassTabs` 透镜选项卡；超过 5 个领域后自动切换为紧凑型 `GlassSelect` 液态玻璃下拉菜单。
+- **共享章节壳层 (`src/components/PaperWalkthroughShell.tsx`)**：统一提供桌面端粘性玻璃目录导览（`IntersectionObserver` 自动高亮当前章节）、响应式主内容栏与出处注脚。
 
-## 目录结构与插件化扩展 · Repository Structure & Auto-Discovery
-
-新增论文只需在 `src/papers/<slug>/` 下建立独立模块并导出 `index.ts`（`paperModule`），`src/data/papers.ts` 会通过 `import.meta.glob` 自动发现、注册目录卡片、聚合领域分类并生成按篇懒加载路由，**无需修改 `App.tsx` 或 `CollectionHub.tsx`**。
+<details>
+<summary><strong>点击展开完整目录结构 · Expand Repository Structure</strong></summary>
 
 ```text
 paper-explain/
-├── .github/workflows/deploy.yml       # 自动测试、构建并部署 GitHub Pages
+├── .github/workflows/deploy.yml       # 自动 Vitest 测试、Vite 构建并部署 GitHub Pages
+├── docs/assets/                       # README 实机高清截图与深/浅色自适应矢量架构图
 ├── src/
 │   ├── components/
-│   │   ├── liquid-glass/              # WebGL2 Liquid Glass UI（原样引入，勿改动）
-│   │   ├── AtmosphericBackdrop.tsx    # 建筑光学网格背景（真实 DOM 渐变 + 内联 SVG 坐标网格）
-│   │   ├── CollectionHub.tsx          # 论文合集索引首页（动态领域筛选 + 检索）
-│   │   ├── MathFormula.tsx            # KaTeX 公式排版组件
+│   │   ├── liquid-glass/              # WebGL2 Liquid Glass UI（36 个原样文件，勿改动内部渲染器）
+│   │   ├── AtmosphericBackdrop.tsx    # 建筑光学网格背景（DOM 渐变 + 内联 SVG 坐标网格）
+│   │   ├── CollectionHub.tsx          # 论文合集索引首页（动态领域筛选 + 全字段检索）
+│   │   ├── MathFormula.tsx            # KaTeX 0.16 公式排版组件
 │   │   ├── PaperWalkthroughShell.tsx  # 论文精讲页共享侧边导览与主栏壳层
-│   │   └── TopGlassNav.tsx            # 顶部玻璃导航栏（中英切换 / 深浅色切换）
+│   │   └── TopGlassNav.tsx            # 顶部玻璃导航栏（中文 / EN 切换 + 深浅色切换）
 │   ├── data/
-│   │   ├── paperTypes.ts              # 可扩展论文模块与目录契约类型
+│   │   ├── paperTypes.ts              # PaperModule / PaperCatalogItem / PaperNavSection 契约类型
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
-│   │   └── papers.test.ts             # 注册表契约、双语字段与懒加载自检测试
+│   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
-│       └── <slug>/
-│           ├── index.ts               # 导出 meta 与 lazy loadPage()
-│           ├── data/                  # 原文表格、常量与双语元数据
-│           ├── engine/                # 浏览器端核验求解器 + Vitest 测试
-│           └── components/            # 各节交互精讲组件
+│       ├── medlean-safety-world-model/
+│       ├── rax-dt-docking/
+│       └── binary-nucleation-circuit/
 └── README.md
 ```
+
+</details>
+
+---
+
+## 三步新增一篇论文 · Add a Paper in 3 Steps
+
+新增论文**无需编辑** `src/App.tsx`、`src/data/papers.ts` 或 `src/components/CollectionHub.tsx`：
+
+1. **新建论文目录** `src/papers/<slug>/`，内含 `data/`、`engine/`（含 Vitest 单元测试）与 `components/<Name>Page.tsx`（使用 `<PaperWalkthroughShell>` 包装）。
+2. **导出标准入口** `src/papers/<slug>/index.ts`（文件夹名必须与 `meta.slug` 一致）：
+
+```ts
+import type { PaperModule } from '@/data/paperTypes'
+
+export const paperModule: PaperModule = {
+  meta: {
+    slug: 'my-new-paper',
+    category: 'machine-learning',
+    categoryLabel: { zh: '机器学习理论', en: 'Machine Learning' },
+    categoryShortLabel: { zh: '机器学习', en: 'ML Theory' },
+    badge: 'ICML',
+    date: '2026-06-01',
+    addedAt: '2026-12-15T20:50:00Z', // 用于首页最新收录倒序排列
+    venue: 'ICML 2026',
+    license: 'arXiv Preprint',
+    doi: 'arXiv:2606.00001',
+    doiUrl: 'https://arxiv.org/abs/2606.00001',
+    title: { zh: '中文标题', en: 'English Title' },
+    originalTitle: 'English Title',
+    authors: 'Author A, Author B',
+    affiliation: { zh: '研究机构', en: 'Institution' },
+    summary: { zh: '核心问题与定量结论…', en: 'Problem and quantitative findings…' },
+    highlights: { zh: ['交互实验台 1', '交互实验台 2'], en: ['Interactive Lab 1', 'Interactive Lab 2'] },
+    metrics: [
+      { value: { zh: '99.1%', en: '99.1%' }, label: { zh: '核心指标 1', en: 'Metric 1' } },
+      { value: { zh: '0', en: '0' }, label: { zh: '核心指标 2', en: 'Metric 2' } },
+    ],
+  },
+  loadPage: () => import('./components/MyNewPaperPage').then((m) => ({ default: m.MyNewPaperPage })),
+}
+
+export default paperModule
+```
+
+3. **运行测试与构建**：`npm test && npm run build` 自动校验所有双语字段、学科计数与异步页面加载；推送 `main` 即自动发布至 `#/paper/<slug>`。
+
+---
+
+## 本地开发与校验 · Local Development & Verification
+
+| 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
+| --- | --- | --- |
+| `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
+| `npm test` | 运行 Vitest 全量单测 | 4 个测试文件共 17 项断言（模块契约 + 3 篇论文求解/内核/统计测试） |
+| `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
+| `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
+
+推送至 `main` 分支后，[`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) 自动执行 `npm ci` → `npm test` → `npm run build` → `actions/deploy-pages@v4` 部署到 **https://felixjiashengfu.github.io/paper-explain/**。
 
 ---
 
 ## 致谢与许可 · Attribution & Licenses
 
-- 收录论文均严格遵循原作者的 **CC-BY 4.0** / 预印本许可与各自源码许可（RaX-DT 源码为 MIT）。
-- 本站界面采用 [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs)（`bilalgursen/liquid-glass`，MIT 许可），并完整保留其 WebGL2 光学常量与物理弹簧参数。
+- 收录论文的原文插图数据、公式与科学结论均严格遵循原作者的 **CC-BY 4.0** / 预印本公开许可与各自源码许可（RaX-DT 开源代码采用 **MIT** 许可）。
+- 本站液态玻璃界面组件采用 [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs)（`bilalgursen/liquid-glass`，**MIT** 许可），完整保留其 WebGL2 光学常量与物理弹簧参数。

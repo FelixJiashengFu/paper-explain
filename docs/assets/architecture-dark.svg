@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Paper Explainer Pluginized Auto-Discovery Architecture (Dark)">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow-blue-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrow-teal-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrow-violet-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="440" rx="18" fill="#090d16"/>
+  <rect width="1200" height="440" rx="18" fill="url(#grid-dark)"/>
+
+  <!-- Header Strip -->
+  <text x="40" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#60a5fa">PLUGINIZED AUTO-DISCOVERY PIPELINE · 插件化自动发现与懒加载架构</text>
+  <line x1="40" y1="58" x2="1160" y2="58" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Column 1: Primary Source -->
+  <rect x="40" y="82" width="244" height="238" rx="16" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="40" y="82" width="244" height="36" rx="16" fill="#172554"/>
+  <rect x="40" y="102" width="244" height="16" fill="#172554"/>
+  <text x="58" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#60a5fa">01 · PRIMARY SOURCE</text>
+  <text x="58" y="142" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">原始文献与实证核查</text>
+  <text x="58" y="164" font-family="-apple-system, sans-serif" font-size="12.5" fill="#94a3b8">PDF · arXiv · ChemRxiv · SI</text>
+
+  <rect x="58" y="184" width="208" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="205" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">全页文本提取 (零静默截断)</text>
+  <rect x="58" y="224" width="208" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="245" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">公式推演 · 附表逐行对齐</text>
+  <rect x="58" y="264" width="208" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="70" y="285" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">原文 / 审读推导 / 局限标注</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="288" y1="200" x2="322" y2="200" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrow-blue-d)"/>
+
+  <!-- Column 2: Paper Plugin -->
+  <rect x="330" y="82" width="268" height="238" rx="16" fill="#0f172a" stroke="#115e59" stroke-width="1.5"/>
+  <rect x="330" y="82" width="268" height="36" rx="16" fill="#134e4a"/>
+  <rect x="330" y="102" width="268" height="16" fill="#134e4a"/>
+  <text x="348" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#2dd4bf">02 · src/papers/&lt;slug&gt;/</text>
+  <text x="348" y="142" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">独立双语精讲模块</text>
+  <text x="348" y="164" font-family="-apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Zero-touch shared router</text>
+
+  <rect x="348" y="184" width="232" height="28" rx="7" fill="#042f2e" stroke="#0f766e"/>
+  <text x="360" y="203" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#2dd4bf">index.ts</text>
+  <text x="424" y="203" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#e2e8f0">meta + lazy loadPage()</text>
+
+  <rect x="348" y="218" width="232" height="28" rx="7" fill="#1e293b" stroke="#334155"/>
+  <text x="360" y="237" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">data/</text>
+  <text x="412" y="237" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#cbd5e1">原文表格 · BibTeX · 导航锚点</text>
+
+  <rect x="348" y="252" width="232" height="28" rx="7" fill="#1e293b" stroke="#334155"/>
+  <text x="360" y="271" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">engine/</text>
+  <text x="422" y="271" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="11.5" fill="#cbd5e1">实时核验引擎 + Vitest</text>
+
+  <rect x="348" y="286" width="232" height="26" rx="7" fill="#1e293b" stroke="#334155"/>
+  <text x="360" y="303" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">components/</text>
+  <text x="448" y="303" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="11" fill="#cbd5e1">Liquid Glass + KaTeX</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="602" y1="200" x2="636" y2="200" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrow-teal-d)"/>
+
+  <!-- Column 3: Auto-Discovery Registry -->
+  <rect x="644" y="82" width="252" height="238" rx="16" fill="#0f172a" stroke="#5b21b6" stroke-width="1.5"/>
+  <rect x="644" y="82" width="252" height="36" rx="16" fill="#2e1065"/>
+  <rect x="644" y="102" width="252" height="16" fill="#2e1065"/>
+  <text x="662" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#a78bfa">03 · AUTO-DISCOVERY</text>
+  <text x="662" y="142" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">自动发现与分包路由</text>
+  <text x="662" y="164" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c4b5fd">glob('../papers/*/index.ts')</text>
+
+  <rect x="662" y="184" width="216" height="32" rx="8" fill="#1e1b4b" stroke="#4338ca"/>
+  <text x="674" y="205" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">自动聚合学科分类与排序</text>
+  <rect x="662" y="224" width="216" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="674" y="245" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">React.lazy 按篇拆包异步加载</text>
+  <rect x="662" y="264" width="216" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="674" y="285" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="12" fill="#e2e8f0">papers.test.ts 双语契约校验</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="900" y1="200" x2="934" y2="200" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow-violet-d)"/>
+
+  <!-- Column 4: CI & GitHub Pages -->
+  <rect x="942" y="82" width="218" height="238" rx="16" fill="#111827" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="942" y="82" width="218" height="36" rx="16" fill="#1d4ed8"/>
+  <rect x="942" y="102" width="218" height="16" fill="#1d4ed8"/>
+  <text x="960" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#dbeafe">04 · LIVE PAGES</text>
+  <text x="960" y="142" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="16" font-weight="700" fill="#ffffff">自动测试与上线</text>
+  <text x="960" y="164" font-family="-apple-system, sans-serif" font-size="12" fill="#93c5fd">GitHub Actions CI/CD</text>
+
+  <rect x="960" y="184" width="182" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="972" y="205" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#e2e8f0">npm test (Vitest)</text>
+  <rect x="960" y="224" width="182" height="32" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="972" y="245" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#e2e8f0">tsc -b &amp;&amp; vite build</text>
+  <rect x="960" y="264" width="182" height="32" rx="8" fill="#2563eb" stroke="#60a5fa"/>
+  <text x="972" y="285" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#ffffff">/#/paper/&lt;slug&gt;</text>
+
+  <!-- Bottom Verification Bar -->
+  <rect x="40" y="344" width="1120" height="66" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <text x="64" y="372" font-family="-apple-system, 'Noto Sans SC', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Shared Core &amp; Quality Gates · 共享底座与质量门禁</text>
+  <text x="64" y="395" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#94a3b8">WebGL2 Liquid Glass (36 verbatim files)  ·  MathFormula (KaTeX 0.16)  ·  PaperWalkthroughShell  ·  TopGlassNav (zh/en + dark/light)</text>
+</svg>
