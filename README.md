@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-14-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="14 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-16-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="16 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-193%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-223%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -214,6 +214,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **用 Schur 补化解多组态微扰理论（CASPT2）的磁盘 I/O 瓶颈**<br>*A Schur Complement Eases the Disk Bottleneck of Multiconfigurational Perturbation Theory* | Per Åke Malmqvist, Roland Lindh (Lund Univ. · Uppsala Univ.)<br>ChemRxiv 2026 (`CC-BY 4.0` · OpenMolcas `0547cadeec`)<br>[DOI: 10.26434/chemrxiv.15014200/v1](https://doi.org/10.26434/chemrxiv.15014200/v1) | 激发类拓扑与 $n_i^2 n_s^2$ 标度台（复现 Table 1 二茂铁 `68.8%` / FeP `82.7%`）；在线无矩阵 Schur-PCG 实验室（验证全能级移动、SPD 保持、残差精确零化、Eq. 6 变分能量与梯度 $\boldsymbol{\lambda}$ 响应）；`HDIRect` / `HDMAx` / `HDCHunks` 帕累托权衡；Table 1–3 与 §4.4 桌面机械硬盘（115 MB/s）实测（FeP 读/写 `477/200 → 102/52 GB`，耗时 `37.8 → 8.9 min`） | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/schur-caspt2-io) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **MSR-ACC/TAE25：面向广域化学空间的耦合簇原子化能基石数据集**<br>*Accurate Chemistry Collection: Coupled cluster atomization energies for broad chemical space* | Sebastian Ehlert, Jan Hermann, Thijs Vogels, …, Paola Gori-Giorgi, Amir Karton (MSR AI4Science · Univ. of New England)<br>arXiv 2026 (`Data CDLA-Permissive-2.0`)<br>[arXiv:2506.14492v5](https://arxiv.org/abs/2506.14492) | W1-F12 分幂两点 CBS 外推与分量分解实验室（HF α=5、CCSD-F12b α=3.67、(T) α=3.22 + ΔCV）；`%TAE[(T)] ≤ 6%` 四门控筛选与共价半径/0-based QCSchema 图枚举检验；73,040 体系与 W4-17/GDB-9/VQM24 对比及 Fig. 6 误差分布与 Fig. 5b 图注勘误 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/msr-acc-tae25) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **EG-XC：基于等变图神经网络的非局域交换关联密度泛函**<br>*Learning Equivariant Non-Local Electron Density Functionals* | Nicholas Gao*, Eike Eberhard*, Stephan Günnemann (Technical Univ. of Munich)<br>ICLR 2025<br>[arXiv:2410.07972v3](https://arxiv.org/abs/2410.07972) | 核中心软分块与正弦–多项式径向滤波 $\mathrm{SO}(3)$ 等变校验（Z-Y-Z 旋转精度 $<10^{-11}$）；2×2 最小基 $\mathrm{H}_2$ 可微 SCF+DIIS 求解器对比 $\partial E_{\mathrm{NL}}/\partial P \neq 0$ 与力场 $\partial E_Z/\partial P \equiv 0$；MD17、3BPA OOD（1200K 1.39 $mE_h$）、QM9 尺寸外推热力图与 Skala-1.1 架构对照 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egxc-equivariant-nonlocal-dft) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **CIDER23X：面向分子与固体的物理约束非局域机器学习交换泛函**<br>*Nonlocal Machine-Learned Exchange Functional for Molecules and Solids* | Kyle Bystrom, Boris Kozinsky (Harvard SEAS · Robert Bosch RTC)<br>arXiv 2024<br>[arXiv:2303.00682v4](https://arxiv.org/abs/2303.00682) | 3D 高斯卷积非局域特征均匀坐标缩放不变性校验、S1/S2 指数与双位置核 PAW/辅助基展开实验室；GMTKN55 55 子集（`PW6B95/CIDER 2.36 kcal/mol MoM`）、255/453 固体能隙（`0.71 / 0.58 eV`）、216 原子金刚石 6.5× 加速与 512 原子 Si 缺陷能级 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/cider23x-nonlocal-ml-exchange) |
@@ -267,6 +268,7 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── schur-caspt2-io/                  # Schur 补消元 CASPT2 I/O 与 HDIRect（ChemRxiv 2026）
 │       ├── msr-acc-tae25/                    # MSR-ACC/TAE25 高精耦合簇原子化能数据集
 │       ├── egxc-equivariant-nonlocal-dft/    # EG-XC 等变图非局域密度泛函（ICLR 2025）
 │       ├── cider23x-nonlocal-ml-exchange/    # CIDER23X 分子与固体非局域机器学习交换泛函
@@ -338,7 +340,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 15 个测试文件共 193 项断言（模块契约 + 14 篇论文求解/内核/统计测试） |
+| `npm test` | 运行 Vitest 全量单测 | 17 个测试文件共 223 项断言（模块契约 + 16 篇论文求解/内核/统计测试） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
