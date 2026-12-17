@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-16-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="16 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-20-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="20 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-223%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-260%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -214,6 +214,10 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **正则化 CASPT2 如何处理入侵态**<br>*Regularized CASPT2: an Intruder-State-Free Approach* | Stefano Battaglia, Lina Fransén, Ignacio Fdez. Galván, Roland Lindh<br>J. Chem. Theory Comput. 18, 4814–4825 (2022)<br>[DOI: 10.1021/acs.jctc.2c00368](https://doi.org/10.1021/acs.jctc.2c00368) | 复现图 1–3 的分母函数，对比实位移、虚位移、σ¹ 和 σ²。用单通道模型计算参考权重和二阶能量，再核对表 1、2 的 24 组 RMSD 与最大绝对偏差。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/regularized-caspt2) |
+| 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **分数电荷与分数自旋如何决定氢原子的能隙**<br>*Discontinuous Nature of the Exchange-Correlation Functional in Strongly Correlated Systems* | Paula Mori-Sánchez, Aron J. Cohen, Weitao Yang<br>Phys. Rev. Lett. 102, 066403 (2009)<br>[DOI: 10.1103/PhysRevLett.102.066403](https://doi.org/10.1103/PhysRevLett.102.066403) | 在氢原子双平面上改变电荷和自旋，观察整数处斜率跳变。按表 I 复算十组导数能隙，比较等自旋混合态的 0、0.576 与 0.472 Eₕ。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/flat-plane-dft) |
+| 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **离域误差为什么近似是分数占据数的二次函数**<br>*Delocalization Errors in Density Functional Theory Are Essentially Quadratic in Fractional Occupation Number* | Diptarka Hait, Martin Head-Gordon<br>J. Phys. Chem. Lett. 9, 6280–6288 (2018)<br>[DOI: 10.1021/acs.jpclett.8b02417](https://doi.org/10.1021/acs.jpclett.8b02417) | 基于作者补充表格中的 6,384 个采样点，重算 47 个泛函及 HF 的斜率、截距和 R²，比较半电子近似与六种多烯的尺寸效应。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/quadratic-delocalization) |
+| 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **能量曲线越直，带隙就越准吗？DFT 中的局域与离域误差**<br>*Localization and Delocalization Errors in Density Functional Theory and Implications for Band-Gap Prediction* | Paula Mori-Sánchez, Aron J. Cohen, Weitao Yang<br>Phys. Rev. Lett. 100, 146401 (2008)<br>[DOI: 10.1103/PhysRevLett.100.146401](https://doi.org/10.1103/PhysRevLett.100.146401) | 从式 (9)–(10) 推导独立片段模型。切换凸、凹和线性能量，检验平移对称性对能隙的影响，对照图 3、4 的氢链结果。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/band-gap-localization) |
 | 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **用 Schur 补化解多组态微扰理论（CASPT2）的磁盘 I/O 瓶颈**<br>*A Schur Complement Eases the Disk Bottleneck of Multiconfigurational Perturbation Theory* | Per Åke Malmqvist, Roland Lindh (Lund Univ. · Uppsala Univ.)<br>ChemRxiv 2026 (`CC-BY 4.0` · OpenMolcas `0547cadeec`)<br>[DOI: 10.26434/chemrxiv.15014200/v1](https://doi.org/10.26434/chemrxiv.15014200/v1) | 激发类拓扑与 $n_i^2 n_s^2$ 标度台（复现 Table 1 二茂铁 `68.8%` / FeP `82.7%`）；在线无矩阵 Schur-PCG 实验室（验证全能级移动、SPD 保持、残差精确零化、Eq. 6 变分能量与梯度 $\boldsymbol{\lambda}$ 响应）；`HDIRect` / `HDMAx` / `HDCHunks` 帕累托权衡；Table 1–3 与 §4.4 桌面机械硬盘（115 MB/s）实测（FeP 读/写 `477/200 → 102/52 GB`，耗时 `37.8 → 8.9 min`） | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/schur-caspt2-io) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **MSR-ACC/TAE25：面向广域化学空间的耦合簇原子化能基石数据集**<br>*Accurate Chemistry Collection: Coupled cluster atomization energies for broad chemical space* | Sebastian Ehlert, Jan Hermann, Thijs Vogels, …, Paola Gori-Giorgi, Amir Karton (MSR AI4Science · Univ. of New England)<br>arXiv 2026 (`Data CDLA-Permissive-2.0`)<br>[arXiv:2506.14492v5](https://arxiv.org/abs/2506.14492) | W1-F12 分幂两点 CBS 外推与分量分解实验室（HF α=5、CCSD-F12b α=3.67、(T) α=3.22 + ΔCV）；`%TAE[(T)] ≤ 6%` 四门控筛选与共价半径/0-based QCSchema 图枚举检验；73,040 体系与 W4-17/GDB-9/VQM24 对比及 Fig. 6 误差分布与 Fig. 5b 图注勘误 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/msr-acc-tae25) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **EG-XC：基于等变图神经网络的非局域交换关联密度泛函**<br>*Learning Equivariant Non-Local Electron Density Functionals* | Nicholas Gao*, Eike Eberhard*, Stephan Günnemann (Technical Univ. of Munich)<br>ICLR 2025<br>[arXiv:2410.07972v3](https://arxiv.org/abs/2410.07972) | 核中心软分块与正弦–多项式径向滤波 $\mathrm{SO}(3)$ 等变校验（Z-Y-Z 旋转精度 $<10^{-11}$）；2×2 最小基 $\mathrm{H}_2$ 可微 SCF+DIIS 求解器对比 $\partial E_{\mathrm{NL}}/\partial P \neq 0$ 与力场 $\partial E_Z/\partial P \equiv 0$；MD17、3BPA OOD（1200K 1.39 $mE_h$）、QM9 尺寸外推热力图与 Skala-1.1 架构对照 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egxc-equivariant-nonlocal-dft) |
@@ -268,6 +272,11 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── regularized-caspt2/              # 入侵态、能级位移与正则化
+│       ├── flat-plane-dft/                  # 分数自旋和导数不连续
+│       ├── quadratic-delocalization/        # 分数占据下的离域误差及补充数据
+│       ├── band-gap-localization/           # 尺寸效应与带隙
+│       ├── _shared/                         # 上述四篇共用的展示组件，无注册入口
 │       ├── schur-caspt2-io/                  # Schur 补消元 CASPT2 I/O 与 HDIRect（ChemRxiv 2026）
 │       ├── msr-acc-tae25/                    # MSR-ACC/TAE25 高精耦合簇原子化能数据集
 │       ├── egxc-equivariant-nonlocal-dft/    # EG-XC 等变图非局域密度泛函（ICLR 2025）
@@ -340,7 +349,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 17 个测试文件共 223 项断言（模块契约 + 16 篇论文求解/内核/统计测试） |
+| `npm test` | 运行 Vitest 全量单测 | 22 个测试文件共 260 个测试（模块契约、双语渲染与 20 篇论文的计算逻辑） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
@@ -350,5 +359,7 @@ export default paperModule
 
 ## 致谢与许可 · Attribution & Licenses
 
-- 收录论文的原文插图数据、公式与科学结论均严格遵循原作者的 **CC-BY 4.0** / 预印本公开许可与各自源码许可（RaX-DT 开源代码采用 **MIT** 许可）。
+- 各篇论文、补充数据与源码的许可分别见原始来源。RaX-DT 开源代码采用 **MIT** 许可。
+- [Hait 与 Head-Gordon 的补充数据](https://doi.org/10.1021/acs.jpclett.8b02417.s001)采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。本站将水及六种多烯工作表的 A–X 列转为 JSON，横坐标由等间距网格恢复，并重新拟合。该数据沿用原许可。
+- [Battaglia 等的正则化 CASPT2 论文](https://doi.org/10.1021/acs.jctc.2c00368)采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本站重绘解析函数并转排表 1 和表 2。
 - 本站液态玻璃界面组件采用 [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs)（`bilalgursen/liquid-glass`，**MIT** 许可），完整保留其 WebGL2 光学常量与物理弹簧参数。
