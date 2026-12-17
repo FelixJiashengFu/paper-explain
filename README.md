@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-<img src="https://img.shields.io/badge/Papers%20Included-9-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="9 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-14-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="14 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-<img src="https://img.shields.io/badge/Vitest-163%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-193%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -197,10 +197,14 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **MSR-ACC/TAE25：面向广域化学空间的耦合簇原子化能基石数据集**<br>*Accurate Chemistry Collection: Coupled cluster atomization energies for broad chemical space* | Sebastian Ehlert, Jan Hermann, Thijs Vogels, …, Paola Gori-Giorgi, Amir Karton (MSR AI4Science · Univ. of New England)<br>arXiv 2026 (`Data CDLA-Permissive-2.0`)<br>[arXiv:2506.14492v5](https://arxiv.org/abs/2506.14492) | W1-F12 分幂两点 CBS 外推与分量分解实验室（HF α=5、CCSD-F12b α=3.67、(T) α=3.22 + ΔCV）；`%TAE[(T)] ≤ 6%` 四门控筛选与共价半径/0-based QCSchema 图枚举检验；73,040 体系与 W4-17/GDB-9/VQM24 对比及 Fig. 6 误差分布与 Fig. 5b 图注勘误 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/msr-acc-tae25) |
+| 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **EG-XC：基于等变图神经网络的非局域交换关联密度泛函**<br>*Learning Equivariant Non-Local Electron Density Functionals* | Nicholas Gao*, Eike Eberhard*, Stephan Günnemann (Technical Univ. of Munich)<br>ICLR 2025<br>[arXiv:2410.07972v3](https://arxiv.org/abs/2410.07972) | 核中心软分块与正弦–多项式径向滤波 $\mathrm{SO}(3)$ 等变校验（Z-Y-Z 旋转精度 $<10^{-11}$）；2×2 最小基 $\mathrm{H}_2$ 可微 SCF+DIIS 求解器对比 $\partial E_{\mathrm{NL}}/\partial P \neq 0$ 与力场 $\partial E_Z/\partial P \equiv 0$；MD17、3BPA OOD（1200K 1.39 $mE_h$）、QM9 尺寸外推热力图与 Skala-1.1 架构对照 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egxc-equivariant-nonlocal-dft) |
+| 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **CIDER23X：面向分子与固体的物理约束非局域机器学习交换泛函**<br>*Nonlocal Machine-Learned Exchange Functional for Molecules and Solids* | Kyle Bystrom, Boris Kozinsky (Harvard SEAS · Robert Bosch RTC)<br>arXiv 2024<br>[arXiv:2303.00682v4](https://arxiv.org/abs/2303.00682) | 3D 高斯卷积非局域特征均匀坐标缩放不变性校验、S1/S2 指数与双位置核 PAW/辅助基展开实验室；GMTKN55 55 子集（`PW6B95/CIDER 2.36 kcal/mol MoM`）、255/453 固体能隙（`0.71 / 0.58 eV`）、216 原子金刚石 6.5× 加速与 512 原子 Si 缺陷能级 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/cider23x-nonlocal-ml-exchange) |
+| 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **从精确交换关联势与能量中学习局域及半局域神经网络密度泛函**<br>*Learning local and semi-local density functionals from exact exchange-correlation potentials and energies* | Bikash Kanungo, Jeffrey Hatch, Paul M. Zimmerman, Vikram Gavini (Univ. of Michigan)<br>arXiv 2024<br>[arXiv:2409.06498v1](https://arxiv.org/abs/2409.06498) | 密度空间路径积分可积性与欧拉–拉格朗日 $v_{\mathrm{xc}}=\delta E_{\mathrm{xc}}/\delta\rho$ 导数检验、氢原子精确逆 DFT $-1/r$ 渐近势与 Eq. (7) 复合损失拆解；PW92/PBE vs NNGGA/NNGGA-UEG $\tanh(s^{1.5})$ 增强因子对比（仅 5 原子+2 分子训练即达 G2 总能 `1.9 kcal/mol`） | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/exact-vxc-neural-dft) |
+| 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **机器能学会密度泛函吗？ML-DFT 的过去、现在与未来**<br>*Can machines learn density functionals? Past, present, and future of ML in DFT* | Ryosuke Akashi, Mihira Sogal, Kieron Burke (QST · UC Irvine)<br>arXiv 2025<br>[arXiv:2503.01709v1](https://arxiv.org/abs/2503.01709) | DC-DFT 变分误差分解实验室（$\Delta E = \Delta E_F + \Delta E_D$ 与 Table 2 RDE 信噪比）；21 格点一维软库仑 Kohn–Sham 自洽迭代演示 KS 正则化器稳定化与均匀标度/分数电子线性校验；Table 1 pcNN 3 分子迁移及构型 vs 组分泛化路线图 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/burke-ml-dft-perspective) |
 | 量子化学与机器学习泛函<br>Quantum Chemistry & Deep XC Functionals | **Skala：以深度学习实现高精度与可扩展的交换关联泛函**<br>*Accurate and scalable exchange-correlation with deep learning* | Giulia Luise, Chin-Wei Huang, Thijs Vogels, Derk P. Kooi, Sebastian Ehlert, …, Jan Hermann, Rianne van den Berg, Paola Gori-Giorgi (Microsoft Research AI4Science)<br>arXiv 2026 (`Code MIT`)<br>[arXiv:2506.14665v6](https://arxiv.org/abs/2506.14665) | 非局域核实验室：Eq. (18) 16 尺度径向基、Eq. (17) $\exp(-\rho)$ 抑制、Theorem 1 实时 $\mathrm{SO}(3)$ 旋转不变性校验与 Eqs. (39)–(45) 均匀坐标缩放（涌现 $T_c^{\mathrm{GKS}} > 0$）；两阶段训练与 REL 自适应采样模拟器（Eqs. 32–36）+ 24 集 409,424 数据检索；GMTKN55 全 55 子集（Table 1，`2.80` WTMAD-2）、W4-17（`0.92`）、偶极矩（`4.43%`）、Grimme 温度计（`53.7%`）、Wiggle150 与 GPU/CPU 标度及 SCF 兜底表（Table 3–6） | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/skala-deep-xc-functional) |
 | 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **密度泛函理论鸟瞰：从 Hohenberg–Kohn 定理到 Kohn–Sham 方程与现代泛函**<br>*A Bird's-Eye View of Density-Functional Theory* | Klaus Capelle (IFSC–USP, Brazil)<br>Brazilian J. Phys. (2006)<br>[arXiv:cond-mat/0211443v5](https://arxiv.org/abs/cond-mat/0211443) | 交互 Fig. 1 信息还原链（格林函数 / 密度矩阵 / HK & RG）与 Footnote 6 指数墙 + Eq. (19) Kato 核尖点（STO vs GTO）；实时 1D Kohn–Sham 自洽求解器验证 Eq. (55) ≡ Eq. (73) 双计修正与 Fig. 3 六大选择；Fig. 2 带隙 $\Delta = \Delta_{\text{KS}} + \Delta_{xc}$ 实验室与 Hartree/HF/KS/Dyson 对比；Levy–Perdew 标度、Lieb–Oxford 下界、单电子 SIE（含 Eq. 90 勘误）与 Ar ($Z=18$) Table 1 单位换算 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/capelle-birds-eye-dft) |
 | 量子化学与机器学习<br>Quantum Chemistry &amp; Machine Learning | **用分数电子约束推进密度泛函前沿：DM21**<br>*Pushing the frontiers of density functionals by solving the fractional electron problem* | James Kirkpatrick, Brendan McMorrow, David H. P. Turban, ..., Paula Mori-Sánchez, Demis Hassabis, Aron J. Cohen (Google DeepMind · ENS/CNRS/PSL · UAM · MPI-FKF)<br>Science 374(6573), 1385–1389 (2021) (`AAAS` · DM21 code `Apache-2.0`)<br>[DOI: 10.1126/science.abj6511](https://doi.org/10.1126/science.abj6511) | 分数电子难题实验室：凸 FC / 凹 FS 误差曲线滑杆 + 两站点带电二聚体模型推导 $\delta^* = 1/2 + \Delta IP/(4\kappa)$ 与离域阈值；键解离实验室：H₂⁺ 虚假结合与 H₂ 的 FS 渐近线、DM21 鼓包与分数占据修复，附 DNA 碱基对 / 压缩 H₂₄ / 双环丁烷三张实体系卡片；架构实验室：11 特征 → MLP → 3 增强因子管线、398,595 参数实时计数与 Eq. (S6) SCF 梯度正则化（二阶微扰 vs 2×2 精确轨道旋转）；基准与消融实验室：Fig. 4B 三大基准、Table S6 子集 12 列、FC/FS/UEG 约束开关映射四种变体、Table S4 双环丁烷、Table S3 偶极矩，逐条标注原文内部不一致 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/dm21-fractional-electron-functional) |
-
 | 分子模拟与计算化学<br>Molecular Simulation & Computational Chemistry | **GenIce3：面向氢无序冰与笼形水合物的重设计结构生成器**<br>*GenIce3: Redesigned generator for hydrogen-disordered ices and clathrate hydrates* | Masakazu Matsumoto, Takuma Yagasaki, Hideki Tanaka (Okayama Univ. · Osaka Univ. · ENAA)<br>ChemRxiv 2026 (`CC-BY 4.0`)<br>[DOI: 10.26434/chemrxiv.15013523/v3](https://doi.org/10.26434/chemrxiv.15013523/v3) | 4×4 环面方冰（六顶点模型）极化实验室：同向环分解、wrap 边求和、单键翻转制造失衡、阶段 1 随机重定向 vs 阶段 2 贪心翻环；响应式依赖 DAG（点击输入失效 / 读结果只补算祖先，验证 Fig. 2 的 4 节点失效集）；缺陷供体–受体账本（Σb = 0 配平与 L/D 临时约束配方）；Pauling 熵与四面体水分子小工具；笼分析欧拉计数（A12 / A16）与 CIF 氢位点判定；CLI 构建器逐字复现 §4.1 三条命令；Table 1–2 全表与复现性声明 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/genice3-ice-generator) |
 | 电催化与能源材料<br>Electrocatalysis & Energy Materials | **Ni/Co 掺入同材异构 MnO₂：以晶格氧机理与 Brønsted 酸性打破线性标度**<br>*Ni and Co incorporation in Isomaterially Heterostructured MnO2 Promotes activity via lattice oxygen mechanism and Brønsted acidity by breaking linear scaling for alkaline water splitting* | Mohammad Mazhar Sadiq, Anurag Jha, Raj Ganesh S. Pala (IIT Kanpur)<br>ChemRxiv 2026 (`CC-BY-NC-ND 4.0`)<br>[DOI: 10.26434/chemrxiv.15013532/v2](https://doi.org/10.26434/chemrxiv.15013532/v2) | 火山图实验室：AEM/LOM 两套 DFT 过电位对实验 η₁₀ + 四步自由能阶梯拖动复算 $\eta=\max\Delta G-1.23$ 并定位 PDS；AOS 与缺陷化学实验室：Eq. (2) 滑杆复现 Table 4 全部 AOS、Table 2 相分数条与 $-2$ 有效电荷账本；Table 1–4 全表核验（含 Fig. 2 箭头交叉复核）、72 h 稳定性与成本指数，SI 未提供项逐条标未核验 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/ni-co-mno2-lom-oer) |
 | 形式化验证与医疗 AI<br>Formal Verification & Medical AI | **MedLean：在多模态大模型时代复兴形式化医疗验证作为安全世界模型**<br>*MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs* | Zhihao Tang, Chao Li, Jun Zhao (Tsinghua & JD Health)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.06157v1](https://arxiv.org/abs/2612.06157) | 可交互三值 $(\top, \bot, \mathrm{unk})$ Lean 4 内核沙盒（Appendix B.1–B.3 与 Eq. 4 一票否决）；1,029→1,861 规则与 Z3 107,338 组合等价审计；428 例多癌种评测与 Astra 职责下降图；50 对防刷分测试 & 23 条定理目录 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/medlean-safety-world-model) |
@@ -245,11 +249,15 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── msr-acc-tae25/                    # MSR-ACC/TAE25 高精耦合簇原子化能数据集
+│       ├── egxc-equivariant-nonlocal-dft/    # EG-XC 等变图非局域密度泛函（ICLR 2025）
+│       ├── cider23x-nonlocal-ml-exchange/    # CIDER23X 分子与固体非局域机器学习交换泛函
+│       ├── exact-vxc-neural-dft/             # 精确逆 DFT 交换关联势与能量联合学习
+│       ├── burke-ml-dft-perspective/         # Akashi–Sogal–Burke ML-DFT 理论综述
 │       ├── skala-deep-xc-functional/         # Skala-1.1 深度学习非局域交换关联泛函
 │       ├── capelle-birds-eye-dft/            # 密度泛函理论鸟瞰精讲（Capelle DFT）
 │       ├── genice3-ice-generator/            # 氢无序冰与笼形水合物生成器（GenIce3）
 │       ├── dm21-fractional-electron-functional/ # 分数电子约束密度泛函（DM21, Science 2021）
-
 │       ├── ni-co-mno2-lom-oer/               # Ni/Co 掺杂同材异构 MnO₂ LOM-OER
 │       ├── ligninpage-generative-ensembles/  # 群体感知木质素集成生成（LigninPAGE）
 │       ├── medlean-safety-world-model/
@@ -311,7 +319,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 10 个测试文件共 49 项断言（模块契约 + 9 篇论文求解/内核/统计测试） |
+| `npm test` | 运行 Vitest 全量单测 | 15 个测试文件共 193 项断言（模块契约 + 14 篇论文求解/内核/统计测试） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
