@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-20-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="20 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-21-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="21 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-260%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-266%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -214,6 +214,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 材料逆向设计与生成 AI<br>Materials Inverse Design & Generative AI | **EGMOF：以混合扩散–Transformer 架构实现高效 MOF 逆向设计**<br>*EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture* | Seunghee Han, Yeonghun Kang, Taeun Bae, …, Alan Aspuru-Guzik, Jihan Kim (KAIST · UofT · Vector Inst.)<br>arXiv 2025 (`cond-mat.mtrl-sci`)<br>[arXiv:2511.03122v3](https://arxiv.org/abs/2511.03122v3) | 模块化 Prop2Desc + Desc2MOF 流水线与 183→184 维 / 1,885 词表精确核验 + 实时 L_CE/L_combo 与 SELFIES [Lr] 校验；DDPM 调度与 Fig. 7c–e (30 g/L) 去噪轨迹回放；Fig. 3 (1k–18k) 缩放与 Fig. 4a 29 数据集筛选图；Beam=5 加权 WMSE 引导解码重排器与正文/图注差异台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egmof-hybrid-diffusion-transformer) |
 | 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **正则化 CASPT2 如何处理入侵态**<br>*Regularized CASPT2: an Intruder-State-Free Approach* | Stefano Battaglia, Lina Fransén, Ignacio Fdez. Galván, Roland Lindh<br>J. Chem. Theory Comput. 18, 4814–4825 (2022)<br>[DOI: 10.1021/acs.jctc.2c00368](https://doi.org/10.1021/acs.jctc.2c00368) | 复现图 1–3 的分母函数，对比实位移、虚位移、σ¹ 和 σ²。用单通道模型计算参考权重和二阶能量，再核对表 1、2 的 24 组 RMSD 与最大绝对偏差。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/regularized-caspt2) |
 | 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **分数电荷与分数自旋如何决定氢原子的能隙**<br>*Discontinuous Nature of the Exchange-Correlation Functional in Strongly Correlated Systems* | Paula Mori-Sánchez, Aron J. Cohen, Weitao Yang<br>Phys. Rev. Lett. 102, 066403 (2009)<br>[DOI: 10.1103/PhysRevLett.102.066403](https://doi.org/10.1103/PhysRevLett.102.066403) | 在氢原子双平面上改变电荷和自旋，观察整数处斜率跳变。按表 I 复算十组导数能隙，比较等自旋混合态的 0、0.576 与 0.472 Eₕ。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/flat-plane-dft) |
 | 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **离域误差为什么近似是分数占据数的二次函数**<br>*Delocalization Errors in Density Functional Theory Are Essentially Quadratic in Fractional Occupation Number* | Diptarka Hait, Martin Head-Gordon<br>J. Phys. Chem. Lett. 9, 6280–6288 (2018)<br>[DOI: 10.1021/acs.jpclett.8b02417](https://doi.org/10.1021/acs.jpclett.8b02417) | 基于作者补充表格中的 6,384 个采样点，重算 47 个泛函及 HF 的斜率、截距和 R²，比较半电子近似与六种多烯的尺寸效应。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/quadratic-delocalization) |
@@ -272,6 +273,7 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── egmof-hybrid-diffusion-transformer/ # EGMOF 混合扩散–Transformer MOF 逆向设计（arXiv 2025）
 │       ├── regularized-caspt2/              # 入侵态、能级位移与正则化
 │       ├── flat-plane-dft/                  # 分数自旋和导数不连续
 │       ├── quadratic-delocalization/        # 分数占据下的离域误差及补充数据
@@ -349,7 +351,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 22 个测试文件共 260 个测试（模块契约、双语渲染与 20 篇论文的计算逻辑） |
+| `npm test` | 运行 Vitest 全量单测 | 23 个测试文件共 266 个测试（模块契约、双语渲染与 21 篇论文的计算逻辑） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
