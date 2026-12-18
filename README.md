@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-22-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="22 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-23-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="23 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-271%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-278%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -214,6 +214,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 可信材料 AI 与自主实验室<br>Trustworthy Materials AI & SDLs | **从自主实验室到 Z 分数：构建面向材料发现的可信人工智能（GIFTERS）**<br>*Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores* | Benhour Amirian*, Ashley S. Dale*, Sergei Kalinin, Jason Hattrick-Simpers (Univ. of Toronto · UTK)<br>Nature Computational Science (Perspective, 2026)<br>[DOI: 10.1038/s43588-026-01077-8](https://doi.org/10.1038/s43588-026-01077-8) | GIFTERS 七维交互雷达与文献原型评分（中位数 5/7、ref. 147 R²=0.998 仅 1/7）；UQ 校准/锐度/离散度/紧密度与 Fig. 1 八面板总览；Kailkhura Fig. 5c/d 全 5 性质少数类误差对比；63 篇文献 Mann–Whitney U=523 复算 + 2×2 Fisher OR 沙盒（F OR=0.06, R OR=4.5）与公平漏斗（32→2/63）；实时 Taylor 稳定性图与 SI 核查台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/gifters-trustworthy-materials-ai) |
 | 智能体与自动化 ML 系统<br>Agentic ML & AutoML Systems | **Model Specializer：让领域专家通过对话安全微调大模型的智能体系统**<br>*Model Specializer: An Agentic System to Democratize LLM Fine-Tuning* | Chufan Gao, Timo Kohlberger, …, Daniel Golden, Peggy Bui (Google)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.25603v2](https://arxiv.org/abs/2612.25603v2) | 四智能体与 8 阶段状态门控 + 动态工具解锁器；Researcher 小样本路由与方差声明触发；6 维非补偿评判与 MPQ-1/MPQ-2 规则沙盒；150 次对抗用户 Auditor 消融（14.7%→5.3%，25 次硬否决）；Table 2–5 全表与 18 配置超参扫描森林图 + 核查台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/model-specializer-agentic-finetuning) |
 | 材料逆向设计与生成 AI<br>Materials Inverse Design & Generative AI | **EGMOF：以混合扩散–Transformer 架构实现高效 MOF 逆向设计**<br>*EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture* | Seunghee Han, Yeonghun Kang, Taeun Bae, …, Alan Aspuru-Guzik, Jihan Kim (KAIST · UofT · Vector Inst.)<br>arXiv 2025 (`cond-mat.mtrl-sci`)<br>[arXiv:2511.03122v3](https://arxiv.org/abs/2511.03122v3) | 模块化 Prop2Desc + Desc2MOF 流水线与 183→184 维 / 1,885 词表精确核验 + 实时 L_CE/L_combo 与 SELFIES [Lr] 校验；DDPM 调度与 Fig. 7c–e (30 g/L) 去噪轨迹回放；Fig. 3 (1k–18k) 缩放与 Fig. 4a 29 数据集筛选图；Beam=5 加权 WMSE 引导解码重排器与正文/图注差异台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egmof-hybrid-diffusion-transformer) |
 | 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **正则化 CASPT2 如何处理入侵态**<br>*Regularized CASPT2: an Intruder-State-Free Approach* | Stefano Battaglia, Lina Fransén, Ignacio Fdez. Galván, Roland Lindh<br>J. Chem. Theory Comput. 18, 4814–4825 (2022)<br>[DOI: 10.1021/acs.jctc.2c00368](https://doi.org/10.1021/acs.jctc.2c00368) | 复现图 1–3 的分母函数，对比实位移、虚位移、σ¹ 和 σ²。用单通道模型计算参考权重和二阶能量，再核对表 1、2 的 24 组 RMSD 与最大绝对偏差。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/regularized-caspt2) |
