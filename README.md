@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-21-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="21 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-22-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="22 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-266%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-271%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -214,6 +214,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 智能体与自动化 ML 系统<br>Agentic ML & AutoML Systems | **Model Specializer：让领域专家通过对话安全微调大模型的智能体系统**<br>*Model Specializer: An Agentic System to Democratize LLM Fine-Tuning* | Chufan Gao, Timo Kohlberger, …, Daniel Golden, Peggy Bui (Google)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.25603v2](https://arxiv.org/abs/2612.25603v2) | 四智能体与 8 阶段状态门控 + 动态工具解锁器；Researcher 小样本路由与方差声明触发；6 维非补偿评判与 MPQ-1/MPQ-2 规则沙盒；150 次对抗用户 Auditor 消融（14.7%→5.3%，25 次硬否决）；Table 2–5 全表与 18 配置超参扫描森林图 + 核查台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/model-specializer-agentic-finetuning) |
 | 材料逆向设计与生成 AI<br>Materials Inverse Design & Generative AI | **EGMOF：以混合扩散–Transformer 架构实现高效 MOF 逆向设计**<br>*EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture* | Seunghee Han, Yeonghun Kang, Taeun Bae, …, Alan Aspuru-Guzik, Jihan Kim (KAIST · UofT · Vector Inst.)<br>arXiv 2025 (`cond-mat.mtrl-sci`)<br>[arXiv:2511.03122v3](https://arxiv.org/abs/2511.03122v3) | 模块化 Prop2Desc + Desc2MOF 流水线与 183→184 维 / 1,885 词表精确核验 + 实时 L_CE/L_combo 与 SELFIES [Lr] 校验；DDPM 调度与 Fig. 7c–e (30 g/L) 去噪轨迹回放；Fig. 3 (1k–18k) 缩放与 Fig. 4a 29 数据集筛选图；Beam=5 加权 WMSE 引导解码重排器与正文/图注差异台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egmof-hybrid-diffusion-transformer) |
 | 电子结构与第一性原理方法<br>Electronic Structure & First-Principles Theory | **正则化 CASPT2 如何处理入侵态**<br>*Regularized CASPT2: an Intruder-State-Free Approach* | Stefano Battaglia, Lina Fransén, Ignacio Fdez. Galván, Roland Lindh<br>J. Chem. Theory Comput. 18, 4814–4825 (2022)<br>[DOI: 10.1021/acs.jctc.2c00368](https://doi.org/10.1021/acs.jctc.2c00368) | 复现图 1–3 的分母函数，对比实位移、虚位移、σ¹ 和 σ²。用单通道模型计算参考权重和二阶能量，再核对表 1、2 的 24 组 RMSD 与最大绝对偏差。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/regularized-caspt2) |
 | 电子结构与量子化学理论<br>Electronic Structure & Quantum Chemistry Theory | **分数电荷与分数自旋如何决定氢原子的能隙**<br>*Discontinuous Nature of the Exchange-Correlation Functional in Strongly Correlated Systems* | Paula Mori-Sánchez, Aron J. Cohen, Weitao Yang<br>Phys. Rev. Lett. 102, 066403 (2009)<br>[DOI: 10.1103/PhysRevLett.102.066403](https://doi.org/10.1103/PhysRevLett.102.066403) | 在氢原子双平面上改变电荷和自旋，观察整数处斜率跳变。按表 I 复算十组导数能隙，比较等自旋混合态的 0、0.576 与 0.472 Eₕ。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/flat-plane-dft) |
@@ -273,6 +274,7 @@ paper-explain/
 │   │   ├── papers.ts                  # import.meta.glob 自动发现注册表
 │   │   └── papers.test.ts             # 注册表契约、双语完整性与懒加载自检测试
 │   └── papers/
+│       ├── model-specializer-agentic-finetuning/ # Model Specializer 门控微调智能体（Google, arXiv 2026）
 │       ├── egmof-hybrid-diffusion-transformer/ # EGMOF 混合扩散–Transformer MOF 逆向设计（arXiv 2025）
 │       ├── regularized-caspt2/              # 入侵态、能级位移与正则化
 │       ├── flat-plane-dft/                  # 分数自旋和导数不连续
@@ -351,7 +353,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 23 个测试文件共 266 个测试（模块契约、双语渲染与 21 篇论文的计算逻辑） |
+| `npm test` | 运行 Vitest 全量单测 | 24 个测试文件共 271 个测试（模块契约、双语渲染与 22 篇论文的计算逻辑） |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
