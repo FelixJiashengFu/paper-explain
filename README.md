@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-23-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="23 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-40-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="40 Papers Included" />
 </p>
 
 <p>
@@ -21,11 +21,12 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-278%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-348%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
   <a href="https://felixjiashengfu.github.io/paper-explain/">在线体验 Live Demo</a> ·
+  <a href="#2026-年-12-月选读--december-reading-guide">12 月选读</a> ·
   <a href="#界面与交互实验台实拍--ui--workbench-showcase">界面实拍</a> ·
   <a href="#已收录论文--included-papers">已收录论文</a> ·
   <a href="#插件化自动发现架构--pluginized-architecture">插件化架构</a> ·
@@ -50,6 +51,24 @@
 
 ---
 
+## 2026 年 12 月选读 · December reading guide
+
+本期新增 **17 篇**，其中 14 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
+
+| 方向 | 直接进入实验 |
+| --- | --- |
+| 化学与能源 · Chemistry & energy | [NMRPeak 核磁解谱](https://felixjiashengfu.github.io/paper-explain/#/paper/nmrpeak-elucidation) · [可极化原子势](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) · [阿秒光谱](https://felixjiashengfu.github.io/paper-explain/#/paper/attosecond-liquid-hhg) · [车载叠层光伏](https://felixjiashengfu.github.io/paper-explain/#/paper/tandem-vehicle-pv) |
+| 人工智能 · AI & audio | [Freehand 智能体](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) · [Recurloop](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) · [360°-JEPA](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) · [DeFormer 音乐分轨](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) |
+| 物理与天文 · Physics & astronomy | [GWTC-6.0 引力波](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) · [ATLAS 瞬子搜索](https://felixjiashengfu.github.io/paper-explain/#/paper/atlas-instanton-search) · [量子比特读出](https://felixjiashengfu.github.io/paper-explain/#/paper/millimeter-qubit-readout) |
+| 地球与经济 · Earth & economics | [全球碳收支](https://felixjiashengfu.github.io/paper-explain/#/paper/global-carbon-budget-2026) · [南极冰架](https://felixjiashengfu.github.io/paper-explain/#/paper/antarctic-cavity-tipping) · [碳返现抽奖](https://felixjiashengfu.github.io/paper-explain/#/paper/carbon-rebate-lottery) |
+| 人类与社会 · Human sciences | [大脑导航](https://felixjiashengfu.github.io/paper-explain/#/paper/navigation-cortex) · [临床试验代表性](https://felixjiashengfu.github.io/paper-explain/#/paper/trial-participation-gap) · [冰期西欧人群](https://felixjiashengfu.github.io/paper-explain/#/paper/glacial-europe-timeline) |
+
+**选题依据**　[360°-JEPA](https://huggingface.co/papers/2612.22573) 和 [Recurloop](https://huggingface.co/papers/2612.03907) 曾列 Hugging Face 日榜第 1，[Freehand](https://huggingface.co/papers/2612.02442) 曾列第 2。[阿秒光谱](https://www.nature.com/articles/s41586-026-11387-6)与[车载光伏](https://www.nature.com/articles/s41586-026-11296-8)在 12 月 19 日的期刊页面上均超过 2 万次访问。物理方向可对照 [LIGO 合作组解读](https://ligo.org/science-summaries/O4c_catalog_omnibus/)、[CERN 报道](https://home.cern/atlas-sees-possible-hint-of-instantons)和 [APS Physics 专题](https://physics.aps.org/articles/v19/s140)。
+
+*These selections combine recent work with public signals of interest. Community votes, journal visits and editorial coverage measure different kinds of attention. Seven entries are preprints. Each lab identifies which results it recalculates and where it uses illustrative inputs.*
+
+---
+
 ## 核心设计亮点 · Core Design Highlights
 
 <table>
@@ -66,7 +85,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>3. 严格实证对齐与 KaTeX 全公式推演</h3>
-      <p>所有正文叙述、数据表、边界条件与实验指标均逐条对照原始论文、附录与支撑材料核验；关键公式采用 KaTeX 0.16 原生排版，辅以自定义矢量图解与审读推导提示。</p>
+      <p>关键数据标注原始论文、图表或补充材料。公式使用 KaTeX 排版，交互图解区分原文结果、公开数据复算和教学示例。</p>
     </td>
     <td width="50%" valign="top">
       <h3>4. 零侵入插件化自动发现与按篇懒加载</h3>
@@ -214,6 +233,23 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 分子模拟与计算化学<br>Molecular Simulation & Computational Chemistry | **让机器学习原子势感知远处的电场**<br>*Polarizable atomic multipoles for learning long-range electrostatics* | Yoonjae Park et al.<br>Nature Communications · Article in Press (2026)<br>2026-12-19<br>[10.1038/s41467-026-79891-x](https://doi.org/10.1038/s41467-026-79891-x) | 改变电场与极化率，求诱导偶极的能量最低点。在 128 个力误差均值中比较多极矩阶数和响应项。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) |
+| 音乐与音频处理<br>Music & Audio Processing | **DeFormer 如何从一首歌里分出 12 组乐器？**<br>*DeFormer: Latent-Based Music Source Separation Beyond Four Stems* | Or Tal, Yossi Adi<br>arXiv:2612.27220v1 [cs.SD] · Preprint<br>2026-12-16 · 预印本<br>[10.48550/arXiv.2612.27220](https://arxiv.org/abs/2612.27220v1) | 试听两种合成音，改变串音与目标保留量，观察残差。对照两个测试集，逐轨重算平均分。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) |
+| 天体物理<br>Astrophysics | **GWTC-6.0 如何从 1,423 个触发中选出 100 个引力波候选？**<br>*GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run* | LIGO Scientific Collaboration, Virgo Collaboration & KAGRA Collaboration<br>GWTC-6.0 · arXiv:2612.23563v1<br>2026-12-15 · 预印本<br>[10.48550/arXiv.2612.23563](https://doi.org/10.48550/arXiv.2612.23563) | 重筛表 2、3 的全部 101 行。对比四套搜索与仪器噪声否决。区分候选数量和样本纯度。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) |
+| 认知神经科学<br>Cognitive neuroscience | **在虚拟城市开出租，大脑怎样把路况变成路线？**<br>*A cortical functional network mediating naturalistic navigation in humans* | Tianjiao Zhang, Emily X. Meschke, Jack L. Gallant<br>Nature Neuroscience<br>2026-12-15<br>[10.1038/s41593-026-02528-1](https://doi.org/10.1038/s41593-026-02528-1) | 拆开 28,134 个特征，检查九类输入。改变解释方差，观察具体性指数。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/navigation-cortex) |
+| 计算机视觉与几何<br>Computer Vision & Geometry | **360°-JEPA 如何让旋转后的全景图认出同一条光线？**<br>*360°-JEPA: Latent Prediction Is All You Need* | Yao Zhang et al.<br>arXiv:2612.22573v2 [cs.CV] · Preprint<br>2026-12-14 · 预印本<br>[10.48550/arXiv.2612.22573](https://arxiv.org/abs/2612.22573v2) | 转动球面上的纬线，观察展开图接缝、极区与面积变化。拆分目标形式和坐标对齐对语义分割、深度估计的影响。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) |
+| 气候与冰冻圈<br>Climate & cryosphere | **南极冰架下的海水变暖后，降温能让它恢复吗？**<br>*Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves* | Kaitlin A. Naughten et al.<br>Nature Climate Change<br>2026-12-11<br>[10.1038/s41558-026-02809-4](https://doi.org/10.1038/s41558-026-02809-4) | 比较两座冰架的升温与降温路径。从盐度偏差复算图 5 的阈值范围。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/antarctic-cavity-tipping) |
+| 行为经济学<br>Behavioral economics | **把碳返现改成抽奖，少花的钱换来了什么？**<br>*Supporting carbon pricing markets with probabilistic cash rebates* | Marco A. Palma, Andreas C. Drichoutis<br>Nature Climate Change<br>2026-12-11<br>[10.1038/s41558-026-02811-w](https://doi.org/10.1038/s41558-026-02811-w) | 复算 8,444 次选择的开支与碳抵消。区分统计差异和非劣效界值。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/carbon-rebate-lottery) |
+| 光谱学与结构解析<br>Spectroscopy & Structure Elucidation | **NMRPeak 如何用未归属的核磁峰筛选分子结构**<br>*NMRPeak: a cross-modal learning system for molecular structure elucidation* | Fanjie Xu et al.<br>Nature Communications · Article in Press (2026)<br>2026-12-10<br>[10.1038/s41467-026-79806-w](https://doi.org/10.1038/s41467-026-79806-w) | 拖动碳峰，检查两轮匹配如何处理额外峰和错误峰。对照 NMRexp 和 Test500 的首位结构命中率。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/nmrpeak-elucidation) |
+| 光谱学与结构解析<br>Spectroscopy & Structure Elucidation | **盐水中的第 17 次谐波为何变暗？用干涉测量电子再碰撞**<br>*Attosecond interferometry of electron recollision in solutions* | Angana Mondal et al.<br>Nature (2026)<br>2026-12-09<br>[10.1038/s41586-026-11387-6](https://doi.org/10.1038/s41586-026-11387-6) | 改变溶质与溶剂的摩尔比，寻找干涉谷底。把相位斜率换算成阿秒，与纯液体实验对照。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/attosecond-liquid-hhg) |
+| 光伏材料与能源转换<br>Photovoltaics & Energy Conversion | **车顶能多跑几公里？从钙钛矿叠层电池到整车发电**<br>*Perovskite/silicon tandem solar modules for automotive photovoltaics* | Zhoucheng Xu et al.<br>Nature 660, 729–738 (2026)<br>2026-12-09<br>[10.1038/s41586-026-11296-8](https://doi.org/10.1038/s41586-026-11296-8) | 从受光面积和认证效率反算组件峰值功率。切换实测、模拟与车型能耗，计算等效续航。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/tandem-vehicle-pv) |
+| 考古与古人类学<br>Archaeology | **冰期西欧的人群何时相遇？从六个古基因组读时间线**<br>*The dynamic genomic prehistory of glacial western Europe* | Emily M. Breslin et al.<br>Nature<br>2026-12-02<br>[10.1038/s41586-026-11193-0](https://doi.org/10.1038/s41586-026-11193-0) | 核对补充表 1 的六个测年区间。用表 9 的八个地点重算两次混合时间。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/glacial-europe-timeline) |
+| 大语言模型架构<br>Language Model Architectures | **Recurloop 如何在层间和词元间重复利用同一套权重？**<br>*Recurloop Transformer: Superposition Across Depth and Tokens* | Wenjun Feng et al.<br>arXiv:2612.03907v1 [cs.CL] · Preprint<br>2026-12-02 · 预印本<br>[10.48550/arXiv.2612.03907](https://arxiv.org/abs/2612.03907v1) | 沿对角线追踪前一词元的反馈，区分预填充和逐词元计算。给定 KV 缓存和首词延迟上限，在五种解码方式中选择。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) |
+| 全球健康<br>Global health | **临床试验招募的人，代表疾病负担最重的地方吗？**<br>*Global inequalities in clinical trial participation* | Wen Lou, Adrian A. Diaz-Faes, Jiangen He, Zhihao Liu, Vincent Larivière<br>Nature<br>2026-12-02<br>[10.1038/s41586-026-11334-5](https://doi.org/10.1038/s41586-026-11334-5) | 用孕产妇和新生儿疾病计算参与负担比。复算两组基尼系数降幅。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/trial-participation-gap) |
+| 智能体与自动化 ML 系统<br>Agentic ML & AutoML Systems | **Freehand 让智能体自己管理上下文，哪些模型从中受益？**<br>*Freehand: The Bitter Lesson Comes to Agent Harnesses* | Zezi Zeng et al.<br>arXiv:2612.02442v2 [cs.AI] · Preprint<br>2026-12-01 · 预印本<br>[10.48550/arXiv.2612.02442](https://arxiv.org/abs/2612.02442v2) | 切换模型或单项基准，核算得分、账单和运行时间。比较按任务数与按配置等权的结果，再看其他档位的反例。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) |
+| 粒子物理<br>Particle physics | **ATLAS 寻找 QCD 瞬子，3.5σ 的超额意味着什么？**<br>*Search for the low-mass isotropic signature of QCD instantons in pp collisions at √s = 13 TeV using the ATLAS detector* | ATLAS Collaboration<br>CERN-EP-2026-284 · arXiv:2611.22092<br>2026-11-17 · 预印本<br>[10.48550/arXiv.2611.22092](https://doi.org/10.48550/arXiv.2611.22092) | 从控制区推算背景。测算残余相关造成的假超额。对照两种闭合修正与可见截面。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/atlas-instanton-search) |
+| 气候与冰冻圈<br>Climate & cryosphere | **全球碳收支 2026 · 化石排放预计下降，总排放为何仍可能增加？**<br>*Global Carbon Budget 2026* | Pierre Friedlingstein et al.<br>Earth System Science Data Discussions<br>2026-11-10 · 预印本<br>[10.5194/essd-2026-895](https://doi.org/10.5194/essd-2026-895) | 核算表 7 中的五项碳通量。对比独立估计与残差反推。用补充表 S7 回看预测修订。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/global-carbon-budget-2026) |
+| 量子信息<br>Quantum information | **毫米波读出超导量子比特，99.2% 保真度能告诉我们什么？**<br>*Millimeter Wave Readout of a Superconducting Qubit* | Akash V. Dixit et al.<br>Physical Review Letters 137, 180803<br>2026-10-30<br>[10.1103/c84y-ggqs](https://doi.org/10.1103/c84y-ggqs) | 比较图 4 的三档光子数。用贝叶斯公式反推读数可信度。复算腔内光子衰减时间。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/millimeter-qubit-readout) |
 | 可信材料 AI 与自主实验室<br>Trustworthy Materials AI & SDLs | **从自主实验室到 Z 分数：构建面向材料发现的可信人工智能（GIFTERS）**<br>*Building trustworthy AI for materials discovery from autonomous laboratories to Z-scores* | Benhour Amirian*, Ashley S. Dale*, Sergei Kalinin, Jason Hattrick-Simpers (Univ. of Toronto · UTK)<br>Nature Computational Science (Perspective, 2026)<br>[DOI: 10.1038/s43588-026-01077-8](https://doi.org/10.1038/s43588-026-01077-8) | GIFTERS 七维交互雷达与文献原型评分（中位数 5/7、ref. 147 R²=0.998 仅 1/7）；UQ 校准/锐度/离散度/紧密度与 Fig. 1 八面板总览；Kailkhura Fig. 5c/d 全 5 性质少数类误差对比；63 篇文献 Mann–Whitney U=523 复算 + 2×2 Fisher OR 沙盒（F OR=0.06, R OR=4.5）与公平漏斗（32→2/63）；实时 Taylor 稳定性图与 SI 核查台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/gifters-trustworthy-materials-ai) |
 | 智能体与自动化 ML 系统<br>Agentic ML & AutoML Systems | **Model Specializer：让领域专家通过对话安全微调大模型的智能体系统**<br>*Model Specializer: An Agentic System to Democratize LLM Fine-Tuning* | Chufan Gao, Timo Kohlberger, …, Daniel Golden, Peggy Bui (Google)<br>arXiv 2026 (`cs.AI`)<br>[arXiv:2612.25603v2](https://arxiv.org/abs/2612.25603v2) | 四智能体与 8 阶段状态门控 + 动态工具解锁器；Researcher 小样本路由与方差声明触发；6 维非补偿评判与 MPQ-1/MPQ-2 规则沙盒；150 次对抗用户 Auditor 消融（14.7%→5.3%，25 次硬否决）；Table 2–5 全表与 18 配置超参扫描森林图 + 核查台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/model-specializer-agentic-finetuning) |
 | 材料逆向设计与生成 AI<br>Materials Inverse Design & Generative AI | **EGMOF：以混合扩散–Transformer 架构实现高效 MOF 逆向设计**<br>*EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture* | Seunghee Han, Yeonghun Kang, Taeun Bae, …, Alan Aspuru-Guzik, Jihan Kim (KAIST · UofT · Vector Inst.)<br>arXiv 2025 (`cond-mat.mtrl-sci`)<br>[arXiv:2511.03122v3](https://arxiv.org/abs/2511.03122v3) | 模块化 Prop2Desc + Desc2MOF 流水线与 183→184 维 / 1,885 词表精确核验 + 实时 L_CE/L_combo 与 SELFIES [Lr] 校验；DDPM 调度与 Fig. 7c–e (30 g/L) 去噪轨迹回放；Fig. 3 (1k–18k) 缩放与 Fig. 4a 29 数据集筛选图；Beam=5 加权 WMSE 引导解码重排器与正文/图注差异台账 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/egmof-hybrid-diffusion-transformer) |
@@ -354,7 +390,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 24 个测试文件共 271 个测试（模块契约、双语渲染与 22 篇论文的计算逻辑） |
+| `npm test` | 运行 Vitest 全量单测 | 46 个测试文件共 348 个测试，覆盖 40 篇论文的模块契约及各项计算、渲染检查 |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
