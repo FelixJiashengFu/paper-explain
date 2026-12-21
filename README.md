@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-40-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="40 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-44-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="44 Papers Included" />
 </p>
 
 <p>
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-348%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-377%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -53,10 +53,12 @@
 
 ## 2026 年 12 月选读 · December reading guide
 
-本期新增 **17 篇**，其中 14 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
+本期新增 **21 篇**，其中 18 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
 
 | 方向 | 直接进入实验 |
 | --- | --- |
+| 有机合成 · Organic synthesis | [环胺氧化与手性](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) · [烷基噻蒽鎓盐](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
+| 电子与光子纠缠 · Electron–photon entanglement | [位置与动量](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-ghost-imaging) · [路径与偏振](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-path-polarization) |
 | 化学与能源 · Chemistry & energy | [NMRPeak 核磁解谱](https://felixjiashengfu.github.io/paper-explain/#/paper/nmrpeak-elucidation) · [可极化原子势](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) · [阿秒光谱](https://felixjiashengfu.github.io/paper-explain/#/paper/attosecond-liquid-hhg) · [车载叠层光伏](https://felixjiashengfu.github.io/paper-explain/#/paper/tandem-vehicle-pv) |
 | 人工智能 · AI & audio | [Freehand 智能体](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) · [Recurloop](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) · [360°-JEPA](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) · [DeFormer 音乐分轨](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) |
 | 物理与天文 · Physics & astronomy | [GWTC-6.0 引力波](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) · [ATLAS 瞬子搜索](https://felixjiashengfu.github.io/paper-explain/#/paper/atlas-instanton-search) · [量子比特读出](https://felixjiashengfu.github.io/paper-explain/#/paper/millimeter-qubit-readout) |
@@ -233,6 +235,10 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 有机合成<br>Organic synthesis | **氧化环的一侧，为什么另一端会出现手性？**<br>*Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction* | Nguyen Le et al.<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02296-2](https://doi.org/10.1038/s41557-026-02296-2) | 切换哌啶的氧化位置，用氘标记复算同位素效应，比较四个过渡态对选择性的贡献。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) |
+| 有机合成<br>Organic synthesis | **烷基噻蒽鎓盐如何把拥挤的小环接到氧、氮和碳上？**<br>*Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation* | Yuanhao Xie, Yazhinimuthu C M & Tobias Ritter<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02323-2](https://doi.org/10.1038/s41557-026-02323-2) | 对照六组核磁产率检验亲电性分界，按 C–C、C–N、C–O 键查看 13 个偶联实例。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
+| 量子信息<br>Quantum information | **电子没穿过光栅，为什么能拍到它？从鬼成像看电子与光子的纠缠**<br>*Experimental demonstration of electron–photon entanglement* | Alexander Preimesberger et al.<br>Nature Physics<br>2026-12-09<br>[10.1038/s41567-026-03506-x](https://doi.org/10.1038/s41567-026-03506-x) | 对比图 4 的六张源数据热图，调节位置差与波矢和的宽度，检验可分态界限。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-ghost-imaging) |
+| 量子信息<br>Quantum information | **电子走哪条路？用光子偏振和干涉条纹验证纠缠**<br>*Observation of quantum entanglement between free electrons and photons* | Jan-Wilke Henke et al.<br>Nature Physics<br>2026-12-09<br>[10.1038/s41567-026-03508-9](https://doi.org/10.1038/s41567-026-03508-9) | 切换图 3 实测条纹，复算图 4 的部分转置本征值，混入白噪声比较两种判据。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-path-polarization) |
 | 分子模拟与计算化学<br>Molecular Simulation & Computational Chemistry | **让机器学习原子势感知远处的电场**<br>*Polarizable atomic multipoles for learning long-range electrostatics* | Yoonjae Park et al.<br>Nature Communications · Article in Press (2026)<br>2026-12-19<br>[10.1038/s41467-026-79891-x](https://doi.org/10.1038/s41467-026-79891-x) | 改变电场与极化率，求诱导偶极的能量最低点。在 128 个力误差均值中比较多极矩阶数和响应项。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) |
 | 音乐与音频处理<br>Music & Audio Processing | **DeFormer 如何从一首歌里分出 12 组乐器？**<br>*DeFormer: Latent-Based Music Source Separation Beyond Four Stems* | Or Tal, Yossi Adi<br>arXiv:2612.27220v1 [cs.SD] · Preprint<br>2026-12-16 · 预印本<br>[10.48550/arXiv.2612.27220](https://arxiv.org/abs/2612.27220v1) | 试听两种合成音，改变串音与目标保留量，观察残差。对照两个测试集，逐轨重算平均分。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) |
 | 天体物理<br>Astrophysics | **GWTC-6.0 如何从 1,423 个触发中选出 100 个引力波候选？**<br>*GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run* | LIGO Scientific Collaboration, Virgo Collaboration & KAGRA Collaboration<br>GWTC-6.0 · arXiv:2612.23563v1<br>2026-12-15 · 预印本<br>[10.48550/arXiv.2612.23563](https://doi.org/10.48550/arXiv.2612.23563) | 重筛表 2、3 的全部 101 行。对比四套搜索与仪器噪声否决。区分候选数量和样本纯度。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) |
@@ -390,7 +396,7 @@ export default paperModule
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 46 个测试文件共 348 个测试，覆盖 40 篇论文的模块契约及各项计算、渲染检查 |
+| `npm test` | 运行 Vitest 全量单测 | 54 个测试文件共 377 个测试，覆盖 44 篇论文的模块契约及各项计算、渲染检查 |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
