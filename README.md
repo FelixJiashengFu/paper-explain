@@ -12,8 +12,8 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-46-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="46 Papers Included" />
-  <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-1-115e59?style=for-the-badge" alt="1 Collection" /></a>
+  <img src="https://img.shields.io/badge/Papers%20Included-52-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="52 Papers Included" />
+  <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-2-115e59?style=for-the-badge" alt="2 Collections" /></a>
 </p>
 
 <p>
@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-407%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-435%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -55,11 +55,15 @@
 
 ## [专题合集 · Collections](https://felixjiashengfu.github.io/paper-explain/#/collections)
 
+**[AI 与量子力学十年脉络合集（2017–2026 · 六篇核心精讲）](https://felixjiashengfu.github.io/paper-explain/#/paper/ai-quantum-mechanics)** 串起 NQS、AGPs 超流体、QiankunNet、FNQS、MagNet 分数量子霍尔晶化与 Meta-design 量子实验元设计六篇论文，每篇均可独立进入浏览器端实时模拟与核验台，并支持一次复制全部 6 条 BibTeX。
+
+[01 NQS 2017](https://felixjiashengfu.github.io/paper-explain/#/paper/nqs-rbm-2017) · [02 Superfluid 2024](https://felixjiashengfu.github.io/paper-explain/#/paper/neural-superfluid-2024) · [03 QiankunNet 2025](https://felixjiashengfu.github.io/paper-explain/#/paper/qiankunnet-2025) · [04 FNQS 2025](https://felixjiashengfu.github.io/paper-explain/#/paper/fnqs-foundation-2025) · [05 MagNet 2026](https://felixjiashengfu.github.io/paper-explain/#/paper/fqhl-magnet-2026) · [06 Meta-design 2026](https://felixjiashengfu.github.io/paper-explain/#/paper/metadesign-quantum-experiments)
+
 **[Skala 合集 · 从原子化能到自洽计算](https://felixjiashengfu.github.io/paper-explain/#/paper/skala)** 把四篇论文放在同一页，支持中英文切换、逐章分享与一次复制四条 BibTeX。首页和专题页都能检索章节标题、作者和 arXiv 编号。
 
 [01 Accelerated DFT](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=acceleration) · [02 MSR-ACC/TAE25](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=tae25) · [03 Skala-1.1](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=functional) · [04 PySCF](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=pyscf)
 
-The collection connects GPU timings, coupled-cluster references, a learned exchange-correlation functional and open-source SCF calculations. Choose any chapter or follow the complete walkthrough. The 44 standalone walkthroughs and this four-paper collection cover 46 distinct papers. TAE25 and Skala also have standalone pages.
+The collections connect standalone interactive walkthroughs covering 52 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
 
 ---
 
@@ -247,6 +251,13 @@ The collection connects GPU timings, coupled-cluster references, a learned excha
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 量子信息 · 专题合集<br>Quantum information · Collection | **AI 与量子力学十年脉络合集（2017–2026）**<br>*Six-paper interactive guide to neural wavefunctions, phase discovery & meta-design* | Carleo & Troyer · Lou et al. · Shang et al. · Rende et al. · Abouelkomsan & Fu · Arlt et al.<br>Science / PRX / NComm / PRXI / NMI · 2017–2026 | 串联 6 篇独立浏览器端实验台、四层物理学标尺、交叉审稿纠偏与一次复制 6 条 BibTeX。 | [进入六篇合集](https://felixjiashengfu.github.io/paper-explain/#/paper/ai-quantum-mechanics) |
+| 量子信息<br>Quantum information | **让语言模型写代码“元设计”整族量子实验**<br>*Meta-designing quantum experiments with language models* | Sören Arlt, Haonan Duan, Felix Li, Sang Michael Xie, Yuhuai Wu & Mario Krenn<br>Nature Machine Intelligence 8, 148–157<br>2026-02-19<br>[10.1038/s42256-025-01153-0](https://doi.org/10.1038/s42256-025-01153-0) | 实时 PyTheus 完美匹配模拟核验 Spin-½ / MG / GHZ（含 Fig. 1 笔误切换）与 Dyck 1 外推失效（10/14），以及 Fig. 5 电路/图态模拟与 51-token 分词器。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/metadesign-quantum-experiments) |
+| 量子信息<br>Quantum information | **第一性原理 AI 发现分数量子霍尔液体的晶化转变（MagNet）**<br>*First-Principles AI finds crystallization of fractional quantum Hall liquids* | Ahmed Abouelkomsan & Liang Fu<br>PRX Intelligence · arXiv:2602.03927v2<br>2026-08-24<br>[10.1103/9qlr-jp6x](https://doi.org/10.1103/9qlr-jp6x) | LL 混合 κ↔r_s 换算与 ν=1/3 晶化窗口对比、环面磁平移相位与拓扑绕数核验、Appendix D 能量归一化表。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/fqhl-magnet-2026) |
+| 量子信息<br>Quantum information | **QiankunNet：自回归 Transformer 在 Fock 空间求解多电子方程**<br>*Solving the many-electron Schrödinger equation with a transformer-based framework* | Honghui Shang, Chu Guo, Yangjun Wu, Zhenyu Li & Jinlong Yang<br>Nature Communications 16, 8464<br>2025-09-29<br>[10.1038/s41467-025-63219-2](https://doi.org/10.1038/s41467-025-63219-2) | 四叉树 MCTS 电子数守恒剪枝实验台、N₂/cc-pVDZ (1.402×10¹²) 与 C₂H₄O / 芬顿反应基准核验。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/qiankunnet-2025) |
+| 量子信息<br>Quantum information | **基础神经量子态 FNQS：一套参数统一求解多哈密顿量**<br>*Foundation neural-networks quantum states as a unified Ansatz for multiple hamiltonians* | Riccardo Rende, Luciano Loris Viteritti, Federico Becca, Antonello Scardicchio, Alessandro Laio & Giuseppe Carleo<br>Nature Communications 16, 7213<br>2025-08-05<br>[10.1038/s41467-025-62098-x](https://doi.org/10.1038/s41467-025-62098-x) | 精确 Jordan–Wigner 1D TFIM 保真度磁化率坍缩 (h_c=1.00, ν=1.00)、P(γ) 加权 SR 方差与 OOD 误差曲线。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/fnqs-foundation-2025) |
+| 量子信息<br>Quantum information | **神经网络超流体波函数：用 AGPs 行列式突破配对瓶颈**<br>*Neural Wave Functions for Superfluids* | Wan Tong Lou, Halvard Sutterud, Gino Cassella, W. M. C. Foulkes, Johannes Knolle, David Pfau & James S. Spencer<br>Physical Review X 14, 021030<br>2024-06-11<br>[10.1103/PhysRevX.14.021030](https://doi.org/10.1103/PhysRevX.14.021030) | Cauchy–Binet 行列式等价实时验证、Pöschl–Teller 幺正势探索、Table IV 配对能隙与 Table I 凝聚分数核验。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/neural-superfluid-2024) |
+| 量子信息<br>Quantum information | **开创神经网络量子态：用 RBM 求解量子多体问题**<br>*Solving the Quantum Many-Body Problem with Artificial Neural Networks* | Giuseppe Carleo & Matthias Troyer<br>Science 355, 602–606<br>2017-02-10<br>[10.1126/science.aag2302](https://doi.org/10.1126/science.aag2302) | 实时 1D TFI 精确对角化 + 平移不变 RBM-SR 训练器（对比 GD）与自学习滤波器可视化。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/nqs-rbm-2017) |
 | 量子化学 · 专题合集<br>Quantum chemistry · Collection | **Skala 合集 · 从原子化能到自洽计算**<br>*From atomization energies to self-consistency* | [Ju et al.](https://arxiv.org/abs/2406.11185v1) · [Ehlert et al.](https://arxiv.org/abs/2506.14492v5) · [Luise et al.](https://arxiv.org/abs/2506.14665v6) · [Sun et al.](https://arxiv.org/abs/2603.14155v2)<br>arXiv · 2024–2026 | 比较泛素与水簇计时，重算 W4-17 分组误差，探索非局域网格通信，逐项对照 GMTKN55 的 55 个子集。 | [进入四篇合集](https://felixjiashengfu.github.io/paper-explain/#/paper/skala) |
 | 有机合成<br>Organic synthesis | **氧化环的一侧，为什么另一端会出现手性？**<br>*Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction* | Nguyen Le et al.<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02296-2](https://doi.org/10.1038/s41557-026-02296-2) | 切换哌啶的氧化位置，用氘标记复算同位素效应，比较四个过渡态对选择性的贡献。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) |
 | 有机合成<br>Organic synthesis | **烷基噻蒽鎓盐如何把拥挤的小环接到氧、氮和碳上？**<br>*Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation* | Yuanhao Xie, Yazhinimuthu C M & Tobias Ritter<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02323-2](https://doi.org/10.1038/s41557-026-02323-2) | 对照六组核磁产率检验亲电性分界，按 C–C、C–N、C–O 键查看 13 个偶联实例。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
