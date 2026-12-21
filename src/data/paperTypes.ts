@@ -1,3 +1,4 @@
+import type { CollectionChapter } from './collections'
 import type { ComponentType } from 'react'
 
 export type Lang = 'zh' | 'en'
@@ -13,6 +14,8 @@ export interface PaperNavSection {
 }
 
 export interface PaperCatalogItem {
+  /** When present this is a single multi-paper walkthrough. IDs match section IDs. */
+  chapters?: readonly CollectionChapter[]
   slug: string
   category: string
   categoryLabel: Record<Lang, string>

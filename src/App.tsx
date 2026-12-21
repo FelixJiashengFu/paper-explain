@@ -1,5 +1,6 @@
 import { Suspense, lazy, useEffect, useState, type ComponentType, type LazyExoticComponent } from 'react'
 import { AtmosphericBackdrop } from '@/components/AtmosphericBackdrop'
+import { resolveReadingRoute } from '@/data/collections'
 import { CollectionHub } from '@/components/CollectionHub'
 import { TopGlassNav } from '@/components/TopGlassNav'
 import { GlassCard } from '@/components/liquid-glass'
@@ -68,23 +69,28 @@ export function App() {
   const navigate = (path: string) => {
     window.location.hash = `#${path}`
     setRoute(path)
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    window.scrollTo({ top: 0, behavior: 'instant' })
   }
 
-  const activePaper = route.startsWith('/paper/')
-    ? PAPER_CATALOG.find((p) => `/paper/${p.slug}` === route)
-    : undefined
+  const { paper: activePaper, chapter } = resolveReadingRoute(route, PAPER_CATALOG)
+  const collectionsOnly = route === '/collections'
 
   useEffect(() => {
     if (activePaper) {
       document.title = `${activePaper.title[lang]} · Paper Explainer`
+    } else if (collectionsOnly) {
+      document.title = lang === 'zh' ? '专题合集 · Paper Explainer' : 'Collections · Paper Explainer'
     } else {
       document.title =
         lang === 'zh'
           ? 'Paper Explainer · 交互式论文精讲馆'
           : 'Paper Explainer · Interactive Scientific Paper Archive'
     }
-  }, [activePaper, lang])
+  }, [activePaper, lang, collectionsOnly])
+
+  useEffect(() => {
+    if (!activePaper) window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [activePaper, collectionsOnly])
 
   const ActivePaperComponent = activePaper ? LAZY_PAPER_PAGES.get(activePaper.slug) : undefined
 
@@ -99,15 +105,19 @@ export function App() {
         onToggleTheme={() => setIsDark((d) => !d)}
         route={route}
         onNavigate={navigate}
-        paperShortTitle={activePaper ? activePaper.title[lang] : undefined}
+        paperShortTitle={activePaper?.title[lang]}
+        collection={activePaper?.chapters?.length ? activePaper : undefined}
       />
 
       {ActivePaperComponent ? (
         <Suspense fallback={<PaperLoadingFallback lang={lang} isDark={isDark} />}>
           <ActivePaperComponent lang={lang} isDark={isDark} />
+          {activePaper?.chapters?.length ? <ChapterJump key={activePaper.slug} id={chapter?.id} /> : null}
         </Suspense>
       ) : (
         <CollectionHub
+          key={collectionsOnly ? 'collections' : 'all'}
+          collectionsOnly={collectionsOnly}
           lang={lang}
           isDark={isDark}
           onOpenPaper={(slug) => navigate(`/paper/${slug}`)}
@@ -118,3 +128,39 @@ export function App() {
 }
 
 export default App
+
+// Mount inside Suspense so the destination exists even on a cold deep link.
+function ChapterJump({ id }: { id?: string }) {
+  useEffect(() => {
+    // A click on the current hash does not dispatch a second hashchange.
+    const onRepeat = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      const link = event.target instanceof Element ? event.target.closest('a') : null
+      if (link?.getAttribute('href') !== location.hash) return
+      event.preventDefault()
+      if (id) document.getElementById(id)?.scrollIntoView()
+      else window.scrollTo({ top: 0 })
+    }
+    document.addEventListener('click', onRepeat)
+    return () => document.removeEventListener('click', onRepeat)
+  }, [id])
+
+  useEffect(() => {
+    if (!id) {
+      window.scrollTo({ top: 0, behavior: 'instant' })
+      return
+    }
+    const target = document.getElementById(id)
+    if (!target) return
+    const align = () => target.scrollIntoView({ behavior: 'instant' })
+    align()
+    target.focus({ preventScroll: true })
+    const initial = window.scrollY
+    let cancelled = false
+    document.fonts.ready.then(() => {
+      if (!cancelled && Math.abs(window.scrollY - initial) < 4) align()
+    })
+    return () => { cancelled = true }
+  }, [id])
+  return null
+}

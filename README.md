@@ -12,7 +12,8 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-44-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="44 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-46-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="46 Papers Included" />
+  <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-1-115e59?style=for-the-badge" alt="1 Collection" /></a>
 </p>
 
 <p>
@@ -21,11 +22,12 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-377%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-407%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
   <a href="https://felixjiashengfu.github.io/paper-explain/">在线体验 Live Demo</a> ·
+  <a href="https://felixjiashengfu.github.io/paper-explain/#/collections">专题合集 Collections</a> ·
   <a href="#2026-年-12-月选读--december-reading-guide">12 月选读</a> ·
   <a href="#界面与交互实验台实拍--ui--workbench-showcase">界面实拍</a> ·
   <a href="#已收录论文--included-papers">已收录论文</a> ·
@@ -48,6 +50,16 @@
 <sub>上方预览随系统深/浅色自动切换 · 点击直达 <a href="https://felixjiashengfu.github.io/paper-explain/">felixjiashengfu.github.io/paper-explain</a></sub>
 
 </div>
+
+---
+
+## [专题合集 · Collections](https://felixjiashengfu.github.io/paper-explain/#/collections)
+
+**[Skala 合集 · 从原子化能到自洽计算](https://felixjiashengfu.github.io/paper-explain/#/paper/skala)** 把四篇论文放在同一页，支持中英文切换、逐章分享与一次复制四条 BibTeX。首页和专题页都能检索章节标题、作者和 arXiv 编号。
+
+[01 Accelerated DFT](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=acceleration) · [02 MSR-ACC/TAE25](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=tae25) · [03 Skala-1.1](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=functional) · [04 PySCF](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=pyscf)
+
+The collection connects GPU timings, coupled-cluster references, a learned exchange-correlation functional and open-source SCF calculations. Choose any chapter or follow the complete walkthrough. The 44 standalone walkthroughs and this four-paper collection cover 46 distinct papers. TAE25 and Skala also have standalone pages.
 
 ---
 
@@ -235,6 +247,7 @@
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 量子化学 · 专题合集<br>Quantum chemistry · Collection | **Skala 合集 · 从原子化能到自洽计算**<br>*From atomization energies to self-consistency* | [Ju et al.](https://arxiv.org/abs/2406.11185v1) · [Ehlert et al.](https://arxiv.org/abs/2506.14492v5) · [Luise et al.](https://arxiv.org/abs/2506.14665v6) · [Sun et al.](https://arxiv.org/abs/2603.14155v2)<br>arXiv · 2024–2026 | 比较泛素与水簇计时，重算 W4-17 分组误差，探索非局域网格通信，逐项对照 GMTKN55 的 55 个子集。 | [进入四篇合集](https://felixjiashengfu.github.io/paper-explain/#/paper/skala) |
 | 有机合成<br>Organic synthesis | **氧化环的一侧，为什么另一端会出现手性？**<br>*Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction* | Nguyen Le et al.<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02296-2](https://doi.org/10.1038/s41557-026-02296-2) | 切换哌啶的氧化位置，用氘标记复算同位素效应，比较四个过渡态对选择性的贡献。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) |
 | 有机合成<br>Organic synthesis | **烷基噻蒽鎓盐如何把拥挤的小环接到氧、氮和碳上？**<br>*Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation* | Yuanhao Xie, Yazhinimuthu C M & Tobias Ritter<br>Nature Chemistry<br>2026-12-16<br>[10.1038/s41557-026-02323-2](https://doi.org/10.1038/s41557-026-02323-2) | 对照六组核磁产率检验亲电性分界，按 C–C、C–N、C–O 键查看 13 个偶联实例。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
 | 量子信息<br>Quantum information | **电子没穿过光栅，为什么能拍到它？从鬼成像看电子与光子的纠缠**<br>*Experimental demonstration of electron–photon entanglement* | Alexander Preimesberger et al.<br>Nature Physics<br>2026-12-09<br>[10.1038/s41567-026-03506-x](https://doi.org/10.1038/s41567-026-03506-x) | 对比图 4 的六张源数据热图，调节位置差与波矢和的宽度，检验可分态界限。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-ghost-imaging) |
@@ -330,6 +343,7 @@ paper-explain/
 │       ├── cider23x-nonlocal-ml-exchange/    # CIDER23X 分子与固体非局域机器学习交换泛函
 │       ├── exact-vxc-neural-dft/             # 精确逆 DFT 交换关联势与能量联合学习
 │       ├── burke-ml-dft-perspective/         # Akashi–Sogal–Burke ML-DFT 理论综述
+│       ├── skala/                            # 四篇专题合集与跨文献对读
 │       ├── skala-deep-xc-functional/         # Skala-1.1 深度学习非局域交换关联泛函
 │       ├── capelle-birds-eye-dft/            # 密度泛函理论鸟瞰精讲（Capelle DFT）
 │       ├── ligninpage-generative-ensembles/  # 群体感知木质素集成生成（LigninPAGE）
@@ -391,12 +405,18 @@ export default paperModule
 
 ---
 
+## 新增专题合集 · Add a collection
+
+1. 沿用单篇模块结构，每个合集只注册一次。在 `meta.chapters` 填入至少两条 [CollectionChapter](./src/data/collections.ts)，按阅读顺序排列。章节包含唯一的 `id`、双语 `label` 与 `title`、作者 `authors` 和来源 `reference`。已有单篇可用 `relatedSlug` 关联。
+2. 在同一页为每篇渲染 `<section id={chapter.id} tabIndex={-1}>`。通过 `chapterHref(slug, chapter.id)` 生成可分享的 `#/paper/<slug>?chapter=<id>`，将对应回调传给 `PaperWalkthroughShell` 的 `sectionHref`。可参考 [Skala 的章节数据](./src/papers/skala/data/sources.ts) 和 [页面](./src/papers/skala/components/SkalaCollection.tsx)。
+3. 首页卡片、专题目录、移动端菜单、学科筛选和检索将自动读取章节，无需为每个专题另建路由。补充双语渲染和计算测试，再运行 `npm test` 与 `npm run build`。
+
 ## 本地开发与校验 · Local Development & Verification
 
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 54 个测试文件共 377 个测试，覆盖 44 篇论文的模块契约及各项计算、渲染检查 |
+| `npm test` | 运行 Vitest 全量单测 | 60 个测试文件共 407 个测试，覆盖 44 篇单篇精讲与 1 个专题合集的注册、检索、路由、计算及渲染 |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 

@@ -7,6 +7,7 @@ export interface PaperWalkthroughShellProps {
   isDark: boolean
   sections: readonly PaperNavSection[]
   ariaLabel: string
+  sectionHref?: (id: string) => string | undefined
   footer?: ReactNode
   children: ReactNode
 }
@@ -16,6 +17,7 @@ export function PaperWalkthroughShell({
   isDark,
   sections,
   ariaLabel,
+  sectionHref,
   footer,
   children,
 }: PaperWalkthroughShellProps) {
@@ -52,11 +54,13 @@ export function PaperWalkthroughShell({
             <nav aria-label={ariaLabel} className="flex flex-col gap-1">
               {sections.map((sec) => {
                 const active = activeId === sec.id
+                const href = sectionHref?.(sec.id)
                 return (
                   <a
                     key={sec.id}
-                    href={`#${sec.id}`}
+                    href={href ?? `#${sec.id}`}
                     onClick={(e) => {
+                      if (href && (window.location.hash !== href || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return
                       e.preventDefault()
                       document.getElementById(sec.id)?.scrollIntoView({ behavior: 'smooth' })
                     }}
