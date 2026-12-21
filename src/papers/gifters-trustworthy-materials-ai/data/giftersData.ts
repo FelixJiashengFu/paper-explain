@@ -915,6 +915,26 @@ export const AUDIT_LEDGER: readonly AuditLedgerEntry[] = [
     location: 'p. 3 · Fig. 1',
   },
   {
+    tag: '原文',
+    tagEn: 'Verbatim',
+    topic: { zh: 'Fig. 2 Tightness 档位原图核验（修正 OCR 误识）', en: 'Fig. 2 tightness bands verified vs. OCR' },
+    detail: {
+      zh: '第 4 页原图 Tightness 面板四档区间实为 10%、30%、50%、90%（OCR 误识为 60%）；Calibration 面板左上标签 “Underconfident” 的首字母 U 被纵轴略微裁切。',
+      en: 'Page 4 Tightness graphic shows 10%, 30%, 50%, 90% intervals (OCR misread 50% as 60%); Calibration y-axis slightly clips the leading “U” in “Underconfident”.',
+    },
+    location: 'p. 4 · Fig. 2',
+  },
+  {
+    tag: '审读推导',
+    tagEn: 'Derivation',
+    topic: { zh: 'Fig. 5c/d 少数类改善并非跨指标单调', en: 'Fig. 5c/d minority gains are not monotonic across metrics' },
+    detail: {
+      zh: '尽管 Fig. 5 图注称迁移学习“在少数类改善最大”，但逐格核对可见：体积（3% 类）MSE 6.3→6.7、R² 0.89→0.88；带隙（1% 类）MSE 1.29→1.42、R² −0.13→−0.24；生成能（7% 类）MAE 0.14→0.20、R² 0.47→0.46，均出现小幅回退（MAE 在 4/5 少数类下降，稳定性 8%/3% 类 R² 仍为负值）。',
+      en: 'While the Fig. 5 caption highlights minority-class gains, checking every cell reveals slight regressions under TL in Volume (3%: MSE 6.3→6.7, R² 0.89→0.88), Bandgap (1%: MSE 1.29→1.42, R² −0.13→−0.24), and Formation energy (7%: MAE 0.14→0.20, R² 0.47→0.46).',
+    },
+    location: 'p. 6 · Fig. 5c–d',
+  },
+  {
     tag: '审读推导',
     tagEn: 'Derivation',
     topic: { zh: 'Fig. 5c 单原子能量分布百分比之和 = 90%', en: 'Fig. 5c Energy/atom class percentages sum to 90%' },

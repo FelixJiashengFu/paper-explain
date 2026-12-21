@@ -219,8 +219,8 @@ export function simulateUqMetrics(params: UqSimParams): UqSimResult {
   const z90 = normalInvCdf(0.95)
   const coverage90 = absZs.filter((az) => az <= z90).length / n
 
-  // Fig. 2 tightness intervals: 10%, 30%, 60%, 90%
-  const tightnessLevels = [0.1, 0.3, 0.6, 0.9].map((level) => ({
+  // Fig. 2 tightness intervals (verified from p. 4 image): 10%, 30%, 50%, 90%
+  const tightnessLevels = [0.1, 0.3, 0.5, 0.9].map((level) => ({
     level,
     width: 2 * normalInvCdf(0.5 + level / 2) * meanSigma,
   }))

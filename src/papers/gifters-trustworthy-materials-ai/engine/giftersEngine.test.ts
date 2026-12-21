@@ -78,7 +78,7 @@ describe('GIFTERS Paper Verification Engine', () => {
     expect(cal.coverage90).toBeGreaterThan(0.84)
     expect(cal.coverage90).toBeLessThan(0.95)
     expect(cal.miscalibrationArea).toBeLessThan(0.05)
-    expect(cal.tightnessLevels).toHaveLength(4)
+    expect(cal.tightnessLevels.map((t) => t.level)).toEqual([0.1, 0.3, 0.5, 0.9])
 
     const over = simulateUqMetrics({
       bias: 0,
