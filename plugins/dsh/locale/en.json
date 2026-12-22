@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper Explainer",
+    "description": "Opens the bilingual interactive Paper Explainer archive in the sidebar and right pane. Automatically serves a local dist/ build offline when available and falls back to GitHub Pages."
+  }
+}

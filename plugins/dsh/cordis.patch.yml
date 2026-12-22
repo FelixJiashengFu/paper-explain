@@ -1,0 +1,8 @@
+# Paper Explainer bundle patch for DeepSeek Harness (DSH).
+# Serves a locally built paper-explain dist/ offline when available (with
+# automatic fallback to GitHub Pages) and mounts the left-sidebar panel plus
+# right-sidebar tab via package.json `dsh.client`.
+- insert:
+    - id: paper-explain
+      name: dsh-paper-explain
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "论文精讲馆 Paper Explainer",
+    "description": "在侧边栏和右侧栏打开双语交互式论文精讲馆（WebGL2 液态玻璃 + KaTeX + 实时核验实验台）。自动优先托管本地 dist/ 离线访问，未构建时自动回退到 GitHub Pages。"
+  }
+}
