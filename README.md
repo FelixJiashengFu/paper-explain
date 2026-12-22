@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-52-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="52 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-53-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="53 Papers Included" />
   <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-2-115e59?style=for-the-badge" alt="2 Collections" /></a>
 </p>
 
@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-435%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-441%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -63,7 +63,7 @@
 
 [01 Accelerated DFT](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=acceleration) · [02 MSR-ACC/TAE25](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=tae25) · [03 Skala-1.1](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=functional) · [04 PySCF](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=pyscf)
 
-The collections connect standalone interactive walkthroughs covering 52 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
+The collections connect standalone interactive walkthroughs covering 53 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
 
 ---
 
@@ -251,6 +251,7 @@ The collections connect standalone interactive walkthroughs covering 52 distinct
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 高分子信息学与聚合物建模<br>Polymer Informatics & ML | **Uni-Macro2：紧凑而精准的跨尺度高分子深度学习框架**<br>*Uni-Macro2: Compact and Accurate Cross-Scale Polymer Deep Learning* | Jintao Wu, Yiran Shan, Rui Zhang* (South China Univ. of Technology)<br>ChemRxiv Preprint · v3 · CC-BY 4.0<br>2026-12-21<br>[10.26434/chemrxiv.15009049/v3](https://doi.org/10.26434/chemrxiv.15009049/v3) | Stage-2 五种链拓扑 BFS 最短路径 $D_{ij}$ 与全局/两跳注意力实验台；4A:4B 八聚体 70→38→36 组合与 Fig. 2b 十二条路径（185 meV 三步差）+ IPEA-xTB 线性校准；Lorentz–Lorenz/Neumann/Einstein/向列序物理求解器；Fig. 4 算力帕累托（0.28 M 参数、13.3–14.8× 提速）与 BCDB/PolyOmics 简单链边界核查。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/uni-macro2-polymer-learning) |
 | 量子信息 · 专题合集<br>Quantum information · Collection | **AI 与量子力学十年脉络合集（2017–2026）**<br>*Six-paper interactive guide to neural wavefunctions, phase discovery & meta-design* | Carleo & Troyer · Lou et al. · Shang et al. · Rende et al. · Abouelkomsan & Fu · Arlt et al.<br>Science / PRX / NComm / PRXI / NMI · 2017–2026 | 串联 6 篇独立浏览器端实验台、四层物理学标尺、交叉审稿纠偏与一次复制 6 条 BibTeX。 | [进入六篇合集](https://felixjiashengfu.github.io/paper-explain/#/paper/ai-quantum-mechanics) |
 | 量子信息<br>Quantum information | **让语言模型写代码“元设计”整族量子实验**<br>*Meta-designing quantum experiments with language models* | Sören Arlt, Haonan Duan, Felix Li, Sang Michael Xie, Yuhuai Wu & Mario Krenn<br>Nature Machine Intelligence 8, 148–157<br>2026-02-19<br>[10.1038/s42256-025-01153-0](https://doi.org/10.1038/s42256-025-01153-0) | 实时 PyTheus 完美匹配模拟核验 Spin-½ / MG / GHZ（含 Fig. 1 笔误切换）与 Dyck 1 外推失效（10/14），以及 Fig. 5 电路/图态模拟与 51-token 分词器。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/metadesign-quantum-experiments) |
 | 量子信息<br>Quantum information | **第一性原理 AI 发现分数量子霍尔液体的晶化转变（MagNet）**<br>*First-Principles AI finds crystallization of fractional quantum Hall liquids* | Ahmed Abouelkomsan & Liang Fu<br>PRX Intelligence · arXiv:2602.03927v2<br>2026-08-24<br>[10.1103/9qlr-jp6x](https://doi.org/10.1103/9qlr-jp6x) | LL 混合 κ↔r_s 换算与 ν=1/3 晶化窗口对比、环面磁平移相位与拓扑绕数核验、Appendix D 能量归一化表。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/fqhl-magnet-2026) |
