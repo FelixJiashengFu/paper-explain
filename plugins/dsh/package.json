@@ -1,0 +1,72 @@
+{
+  "name": "dsh-paper-explain",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness (DSH) sidebar plugin for Paper Explainer: embeds the bilingual WebGL2 Liquid Glass interactive scientific paper archive with automatic local offline dist/ serving and GitHub Pages fallback.",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./core": "./lib/core.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --check lib/index.js && node --check lib/core.js && node --check lib/client.js && node --test test/core.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "paper-explain",
+    "paper-explainer",
+    "scientific-papers",
+    "interactive-walkthrough",
+    "katex"
+  ],
+  "license": "MIT",
+  "author": "Jiasheng Fu (https://github.com/FelixJiashengFu)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FelixJiashengFu/paper-explain.git",
+    "directory": "plugins/dsh"
+  },
+  "homepage": "https://felixjiashengfu.github.io/paper-explain/",
+  "bugs": {
+    "url": "https://github.com/FelixJiashengFu/paper-explain/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.2"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

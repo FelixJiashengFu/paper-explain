@@ -423,6 +423,16 @@ export default paperModule
 2. 在同一页为每篇渲染 `<section id={chapter.id} tabIndex={-1}>`。通过 `chapterHref(slug, chapter.id)` 生成可分享的 `#/paper/<slug>?chapter=<id>`，将对应回调传给 `PaperWalkthroughShell` 的 `sectionHref`。可参考 [Skala 的章节数据](./src/papers/skala/data/sources.ts) 和 [页面](./src/papers/skala/components/SkalaCollection.tsx)。
 3. 首页卡片、专题目录、移动端菜单、学科筛选和检索将自动读取章节，无需为每个专题另建路由。补充双语渲染和计算测试，再运行 `npm test` 与 `npm run build`。
 
+## DeepSeek Harness (DSH) 插件 · DSH Plugin
+
+仓库内置零依赖适配包 [`plugins/dsh/`](./plugins/dsh/README.md)（`dsh-paper-explain`），通过 Host 静态托管与独立 `iframe` 隔离将本站接入 DSH 左侧栏主面板与右侧栏标签页（自动优先离线托管本地 `dist/`，未构建时回退到 GitHub Pages）：
+
+```bash
+dsh plugin --profile desktop add github:FelixJiashengFu/paper-explain#path:plugins/dsh
+```
+
+在仓库根目录执行 `npm run build` 即可启用本地离线模式，并在面板工具栏一键切换「本地 / 在线」；会话内支持 `/paper-explain` 查看当前数据源与构建状态。
+
 ## 本地开发与校验 · Local Development & Verification
 
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
