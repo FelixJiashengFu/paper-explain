@@ -2,8 +2,18 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { getPaperModule } from '@/data/papers'
 
-describe('Electronic structure walkthroughs', () => {
-  it.each(['regularized-caspt2', 'flat-plane-dft', 'quadratic-delocalization', 'band-gap-localization'])(
+describe('Shared study walkthroughs', () => {
+  it.each([
+    'regularized-caspt2',
+    'flat-plane-dft',
+    'quadratic-delocalization',
+    'band-gap-localization',
+    'lasch-near-room-superconductivity',
+    'earth-as-exoplanet',
+    'nir-multiple-resonance-dyes',
+    'idpfold2-conformational-ensembles',
+    'pull-push-vq',
+  ])(
     'renders the sections and valid equations in both languages for %s',
     async (slug) => {
       const paper = getPaperModule(slug)!
