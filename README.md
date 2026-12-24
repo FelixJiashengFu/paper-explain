@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-53-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="53 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-58-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="58 Papers Included" />
   <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-2-115e59?style=for-the-badge" alt="2 Collections" /></a>
 </p>
 
@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-441%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-486%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -63,27 +63,28 @@
 
 [01 Accelerated DFT](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=acceleration) · [02 MSR-ACC/TAE25](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=tae25) · [03 Skala-1.1](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=functional) · [04 PySCF](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=pyscf)
 
-The collections connect standalone interactive walkthroughs covering 53 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
+The collections connect standalone interactive walkthroughs covering 58 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
 
 ---
 
 ## 2026 年 12 月选读 · December reading guide
 
-本期新增 **21 篇**，其中 18 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
+本期新增 **26 篇**，其中 23 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
 
 | 方向 | 直接进入实验 |
 | --- | --- |
 | 有机合成 · Organic synthesis | [环胺氧化与手性](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) · [烷基噻蒽鎓盐](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
 | 电子与光子纠缠 · Electron–photon entanglement | [位置与动量](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-ghost-imaging) · [路径与偏振](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-path-polarization) |
 | 化学与能源 · Chemistry & energy | [NMRPeak 核磁解谱](https://felixjiashengfu.github.io/paper-explain/#/paper/nmrpeak-elucidation) · [可极化原子势](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) · [阿秒光谱](https://felixjiashengfu.github.io/paper-explain/#/paper/attosecond-liquid-hhg) · [车载叠层光伏](https://felixjiashengfu.github.io/paper-explain/#/paper/tandem-vehicle-pv) |
-| 人工智能 · AI & audio | [Freehand 智能体](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) · [Recurloop](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) · [360°-JEPA](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) · [DeFormer 音乐分轨](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) |
-| 物理与天文 · Physics & astronomy | [GWTC-6.0 引力波](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) · [ATLAS 瞬子搜索](https://felixjiashengfu.github.io/paper-explain/#/paper/atlas-instanton-search) · [量子比特读出](https://felixjiashengfu.github.io/paper-explain/#/paper/millimeter-qubit-readout) |
+| 人工智能 · AI & audio | [Freehand 智能体](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) · [Recurloop](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) · [360°-JEPA](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) · [DeFormer 音乐分轨](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) · [PPVQ 码本训练](https://felixjiashengfu.github.io/paper-explain/#/paper/pull-push-vq) |
+| 物理与天文 · Physics & astronomy | [GWTC-6.0 引力波](https://felixjiashengfu.github.io/paper-explain/#/paper/gwtc6-gravitational-waves) · [ATLAS 瞬子搜索](https://felixjiashengfu.github.io/paper-explain/#/paper/atlas-instanton-search) · [量子比特读出](https://felixjiashengfu.github.io/paper-explain/#/paper/millimeter-qubit-readout) · [近室温超导](https://felixjiashengfu.github.io/paper-explain/#/paper/lasch-near-room-superconductivity) · [把地球当系外行星](https://felixjiashengfu.github.io/paper-explain/#/paper/earth-as-exoplanet) |
+| 蛋白质与成像 · Proteins & imaging | [IDPFold2 构象系综](https://felixjiashengfu.github.io/paper-explain/#/paper/idpfold2-conformational-ensembles) · [近红外染料](https://felixjiashengfu.github.io/paper-explain/#/paper/nir-multiple-resonance-dyes) |
 | 地球与经济 · Earth & economics | [全球碳收支](https://felixjiashengfu.github.io/paper-explain/#/paper/global-carbon-budget-2026) · [南极冰架](https://felixjiashengfu.github.io/paper-explain/#/paper/antarctic-cavity-tipping) · [碳返现抽奖](https://felixjiashengfu.github.io/paper-explain/#/paper/carbon-rebate-lottery) |
 | 人类与社会 · Human sciences | [大脑导航](https://felixjiashengfu.github.io/paper-explain/#/paper/navigation-cortex) · [临床试验代表性](https://felixjiashengfu.github.io/paper-explain/#/paper/trial-participation-gap) · [冰期西欧人群](https://felixjiashengfu.github.io/paper-explain/#/paper/glacial-europe-timeline) |
 
 **选题依据**　[360°-JEPA](https://huggingface.co/papers/2612.22573) 和 [Recurloop](https://huggingface.co/papers/2612.03907) 曾列 Hugging Face 日榜第 1，[Freehand](https://huggingface.co/papers/2612.02442) 曾列第 2。[阿秒光谱](https://www.nature.com/articles/s41586-026-11387-6)与[车载光伏](https://www.nature.com/articles/s41586-026-11296-8)在 12 月 19 日的期刊页面上均超过 2 万次访问。物理方向可对照 [LIGO 合作组解读](https://ligo.org/science-summaries/O4c_catalog_omnibus/)、[CERN 报道](https://home.cern/atlas-sees-possible-hint-of-instantons)和 [APS Physics 专题](https://physics.aps.org/articles/v19/s140)。
 
-*These selections combine recent work with public signals of interest. Community votes, journal visits and editorial coverage measure different kinds of attention. Seven entries are preprints. Each lab identifies which results it recalculates and where it uses illustrative inputs.*
+*These selections combine recent work with public signals of interest. Community votes, journal visits and editorial coverage measure different kinds of attention. Eight entries are preprints. Each lab identifies which results it recalculates and where it uses illustrative inputs.*
 
 ---
 
@@ -251,6 +252,11 @@ The collections connect standalone interactive walkthroughs covering 53 distinct
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 超导与高压物理<br>Superconductivity & High Pressure | **接近 270 K 的超导转变，证据走到了哪一步？**<br>*Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H* | Feng Du et al.<br>Nature 660, 1031–1037<br>2026-12-16<br>[10.1038/s41586-026-11367-w](https://doi.org/10.1038/s41586-026-11367-w) | 改变平均点数，检验零电阻的统计误差。对比 GL 与 WHH 上临界场，按比例画出 0.12 T 周期对应的磁通环。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/lasch-near-room-superconductivity) |
+| 天体物理<br>Astrophysics | **如果地球是一颗系外行星，我们能看出它有海洋吗？**<br>*Spectral observations of Earth as a habitable exoplanet analogue* | A. A. Simon et al.<br>Nature 660, 1007–1011<br>2026-12-16<br>[10.1038/s41586-026-11395-6](https://doi.org/10.1038/s41586-026-11395-6) | 调节相位角，比较 Lambert 与 Henyey–Greenstein 曲线。计算海面反光穿过大气的比例，检查地球何时超出光谱仪视场。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/earth-as-exoplanet) |
+| 化学生物学与荧光成像<br>Chemical Biology & Fluorescence | **近红外染料为什么总是偏暗？把氧原子换个位置就亮了 94 倍**<br>*A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores* | Xinqi Zhou et al.<br>Nature Chemistry<br>2026-12-22<br>[10.1038/s41557-026-02289-1](https://doi.org/10.1038/s41557-026-02289-1) | 切换邻位与对位异构体，复算亮度。用能隙定律演示波长与非辐射衰减的关系，推导量子产率提升的上限。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/nir-multiple-resonance-dyes) |
+| 结构生物学与蛋白质建模<br>Structural Biology & Protein Modelling | **一条序列，一千种构象：怎样检验预测的蛋白质系综？**<br>*Conformational ensemble prediction for multidomain proteins and complexes* | Junjie Zhu, Sören von Bülow, Hongyi Liu, Kresten Lindorff-Larsen & Hai-Feng Chen<br>Nature<br>2026-12-16<br>[10.1038/s41586-026-11440-4](https://doi.org/10.1038/s41586-026-11440-4) | 改变保留的专家数，用回转半径给虚构系综重新加权。为五项命中率补上 95% 区间，计算稀有状态被采到的概率。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/idpfold2-conformational-ensembles) |
+| 计算机视觉与几何<br>Computer Vision & Geometry | **去掉两项辅助损失后，怎样让码本里的每个码都学到东西？**<br>*Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses* | Joowon Kim, Jung Hyun Lee, Joonsuk Park, Eunho Yang & Jeonghoon Kim<br>arXiv:2612.21769v2 · Preprint<br>2026-12-15 · 预印本<br>[10.48550/arXiv.2612.21769](https://arxiv.org/abs/2612.21769v2) | 拖动特征与重建目标，用式 (11) 重算五个码的拉近与推远。对照有无引导时的 gFID 降幅。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/pull-push-vq) |
 | 高分子信息学与聚合物建模<br>Polymer Informatics & ML | **Uni-Macro2：紧凑而精准的跨尺度高分子深度学习框架**<br>*Uni-Macro2: Compact and Accurate Cross-Scale Polymer Deep Learning* | Jintao Wu, Yiran Shan, Rui Zhang* (South China Univ. of Technology)<br>ChemRxiv Preprint · v3 · CC-BY 4.0<br>2026-12-21<br>[10.26434/chemrxiv.15009049/v3](https://doi.org/10.26434/chemrxiv.15009049/v3) | Stage-2 五种链拓扑 BFS 最短路径 $D_{ij}$ 与全局/两跳注意力实验台；4A:4B 八聚体 70→38→36 组合与 Fig. 2b 十二条路径（185 meV 三步差）+ IPEA-xTB 线性校准；Lorentz–Lorenz/Neumann/Einstein/向列序物理求解器；Fig. 4 算力帕累托（0.28 M 参数、13.3–14.8× 提速）与 BCDB/PolyOmics 简单链边界核查。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/uni-macro2-polymer-learning) |
 | 量子信息 · 专题合集<br>Quantum information · Collection | **AI 与量子力学十年脉络合集（2017–2026）**<br>*Six-paper interactive guide to neural wavefunctions, phase discovery & meta-design* | Carleo & Troyer · Lou et al. · Shang et al. · Rende et al. · Abouelkomsan & Fu · Arlt et al.<br>Science / PRX / NComm / PRXI / NMI · 2017–2026 | 串联 6 篇独立浏览器端实验台、四层物理学标尺、交叉审稿纠偏与一次复制 6 条 BibTeX。 | [进入六篇合集](https://felixjiashengfu.github.io/paper-explain/#/paper/ai-quantum-mechanics) |
 | 量子信息<br>Quantum information | **让语言模型写代码“元设计”整族量子实验**<br>*Meta-designing quantum experiments with language models* | Sören Arlt, Haonan Duan, Felix Li, Sang Michael Xie, Yuhuai Wu & Mario Krenn<br>Nature Machine Intelligence 8, 148–157<br>2026-02-19<br>[10.1038/s42256-025-01153-0](https://doi.org/10.1038/s42256-025-01153-0) | 实时 PyTheus 完美匹配模拟核验 Spin-½ / MG / GHZ（含 Fig. 1 笔误切换）与 Dyck 1 外推失效（10/14），以及 Fig. 5 电路/图态模拟与 51-token 分词器。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/metadesign-quantum-experiments) |
@@ -438,7 +444,7 @@ dsh plugin --profile desktop add github:FelixJiashengFu/paper-explain#path:plugi
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 60 个测试文件共 407 个测试，覆盖 44 篇单篇精讲与 1 个专题合集的注册、检索、路由、计算及渲染 |
+| `npm test` | 运行 Vitest 全量单测 | 72 个测试文件共 486 个测试，覆盖 56 篇单篇精讲与 2 个专题合集的注册、检索、路由、计算及渲染 |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
