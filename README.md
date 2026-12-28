@@ -12,7 +12,7 @@
   <a href="https://github.com/FelixJiashengFu/paper-explain/actions/workflows/deploy.yml">
     <img src="https://img.shields.io/github/actions/workflow/status/FelixJiashengFu/paper-explain/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=Pages%20Deploy" alt="Deploy Status" />
   </a>
-  <img src="https://img.shields.io/badge/Papers%20Included-58-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="58 Papers Included" />
+  <img src="https://img.shields.io/badge/Papers%20Included-70-0f766e?style=for-the-badge&logo=bookstack&logoColor=white" alt="70 Papers Included" />
   <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-2-115e59?style=for-the-badge" alt="2 Collections" /></a>
 </p>
 
@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 7" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/WebGL2-Liquid%20Glass-0f172a?style=flat-square" alt="WebGL2 Liquid Glass" />
-  <img src="https://img.shields.io/badge/Vitest-486%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Vitest-601%20Tests-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 <p>
@@ -63,17 +63,18 @@
 
 [01 Accelerated DFT](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=acceleration) · [02 MSR-ACC/TAE25](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=tae25) · [03 Skala-1.1](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=functional) · [04 PySCF](https://felixjiashengfu.github.io/paper-explain/#/paper/skala?chapter=pyscf)
 
-The collections connect standalone interactive walkthroughs covering 58 distinct papers across quantum mechanics, quantum chemistry, AI, and physics.
+The collections connect standalone interactive walkthroughs covering 70 distinct papers across quantum mechanics, quantum chemistry, AI, materials science, and physics.
 
 ---
 
 ## 2026 年 12 月选读 · December reading guide
 
-本期新增 **26 篇**，其中 23 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
+本期新增 **38 篇**，其中 25 篇于 12 月发表或首发。另收录 10–11 月的毫米波量子比特读出、ATLAS 瞬子搜索和年度全球碳收支研究，以及 12 篇材料学突破精讲（2 篇 12 月、3 篇 11 月、5 篇 10 月及其他月份，含 2025 年发表、12 月重新报道的细菌纤维素研究）。点击题目即可操作实验，原文、引用和计算范围见各篇精讲。
 
 | 方向 | 直接进入实验 |
 | --- | --- |
 | 有机合成 · Organic synthesis | [环胺氧化与手性](https://felixjiashengfu.github.io/paper-explain/#/paper/chiral-lactam-oxidation) · [烷基噻蒽鎓盐](https://felixjiashengfu.github.io/paper-explain/#/paper/alkyl-thianthrenium-coupling) |
+| 材料学突破 · Materials breakthroughs | [透明致密化木材](https://felixjiashengfu.github.io/paper-explain/#/paper/transparent-densified-wood) · [细菌纤维素](https://felixjiashengfu.github.io/paper-explain/#/paper/bacterial-cellulose-supermaterial) · [电介质电容器](https://felixjiashengfu.github.io/paper-explain/#/paper/dielectric-capacitor-decoupling) · [NbP 纳米带](https://felixjiashengfu.github.io/paper-explain/#/paper/nbp-semimetal-nanoribbons) · [Bi₂S₃ 伪直接半导体](https://felixjiashengfu.github.io/paper-explain/#/paper/bismuth-sulfide-pseudo-direct) · [有机长余辉](https://felixjiashengfu.github.io/paper-explain/#/paper/organic-long-persistent-luminescence) · [MnTe 交替磁振子](https://felixjiashengfu.github.io/paper-explain/#/paper/mnte-chiral-altermagnon) · [EuSi p 波磁性](https://felixjiashengfu.github.io/paper-explain/#/paper/eusi-p-wave-magnetism) · [BiFeO₃ 超薄多铁](https://felixjiashengfu.github.io/paper-explain/#/paper/bifeo3-altermagnetic-textures) · [PFAS 钯膜](https://felixjiashengfu.github.io/paper-explain/#/paper/pfas-reactive-hydrogen-membrane) · [石墨烯红外捕获](https://felixjiashengfu.github.io/paper-explain/#/paper/graphene-magnetophotoelectric) · [钼室温再结晶](https://felixjiashengfu.github.io/paper-explain/#/paper/molybdenum-pop-in-recrystallization) |
 | 电子与光子纠缠 · Electron–photon entanglement | [位置与动量](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-ghost-imaging) · [路径与偏振](https://felixjiashengfu.github.io/paper-explain/#/paper/electron-photon-path-polarization) |
 | 化学与能源 · Chemistry & energy | [NMRPeak 核磁解谱](https://felixjiashengfu.github.io/paper-explain/#/paper/nmrpeak-elucidation) · [可极化原子势](https://felixjiashengfu.github.io/paper-explain/#/paper/polarizable-multipoles) · [阿秒光谱](https://felixjiashengfu.github.io/paper-explain/#/paper/attosecond-liquid-hhg) · [车载叠层光伏](https://felixjiashengfu.github.io/paper-explain/#/paper/tandem-vehicle-pv) |
 | 人工智能 · AI & audio | [Freehand 智能体](https://felixjiashengfu.github.io/paper-explain/#/paper/freehand-agent-harness) · [Recurloop](https://felixjiashengfu.github.io/paper-explain/#/paper/recurloop-transformer) · [360°-JEPA](https://felixjiashengfu.github.io/paper-explain/#/paper/360-jepa) · [DeFormer 音乐分轨](https://felixjiashengfu.github.io/paper-explain/#/paper/deformer-music-separation) · [PPVQ 码本训练](https://felixjiashengfu.github.io/paper-explain/#/paper/pull-push-vq) |
@@ -252,6 +253,18 @@ The collections connect standalone interactive walkthroughs covering 58 distinct
 
 | 领域 Field | 论文 Paper | 作者与来源 Authors & Source | 交互亮点 Interactive Features | 入口 Entry |
 | --- | --- | --- | --- | --- |
+| 金属材料与力学<br>Metals & Mechanical Behaviour | **室温“戳一下”就让钼再结晶：纳米压痕 pop-in 能局部改造金属吗？**<br>*Mechanically driven grain refinement in Mo by nanoindentation pop-ins: A case of transient instability* | Feitao Li et al.<br>PNAS 123, e2612140123<br>2026-10-27<br>[10.1073/pnas.2612140123](https://doi.org/10.1073/pnas.2612140123) | 拖动载荷与针尖半径，算 Hertz 接触压力。切换激活能 Q 看 300 K 与 1273 K 的热激活加速倍数，按 Hall–Petch 对照 1 µm / 100 nm / 20 nm 晶粒强度。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/molybdenum-pop-in-recrystallization) |
+| 二维材料与光电器件<br>2D Materials & Optoelectronics | **用电压“护栏”分开电子和空穴：石墨烯能否捕获硅错过的红外光？**<br>*Magnetophotoelectric effect in graphene via tailored potential landscapes* | Joris Josiek et al.<br>Physical Review Applied 26, 024061<br>2026-08-21<br>[10.1103/k1y8-vr4y](https://doi.org/10.1103/k1y8-vr4y) | 调光子能量与磁场，算回旋半径、轨道直径与周期。改变带隙，看硅截止波长与 5778 K 黑体在带隙以下的功率占比。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/graphene-magnetophotoelectric) |
+| 环境催化与水处理<br>Environmental Catalysis & Water Treatment | **钯膜上的活性氢，如何拆开 PFAS 的 C–F 键？**<br>*Catalytic reactive-hydrogen membranes for rapid capture and hydrodefluorination of six PFAS of regulatory concern* | Min Long et al.<br>PNAS 123, e2613985123<br>2026-10-19<br>[10.1073/pnas.2613985123](https://doi.org/10.1073/pnas.2613985123) | 切换键型比较断键所需波长。拖动脱氟率算每分子 PFOA 释放的氟与 H₂ 化学计量，用一级动力学把 58 天 >90% 去除换算成速率与半衰期。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/pfas-reactive-hydrogen-membrane) |
+| 发光与光电子材料<br>Luminescent & Optoelectronic Materials | **不用稀土的有机长余辉：亮度和时长由什么决定？**<br>*Designing charge carrier and exciton dynamics for efficient organic long-persistent luminescence* | Rengo Yoshioka, Liliia Moshniaha & Ryota Kabe<br>Nature Communications 17, 12204<br>2026-12-17<br>[10.1038/s41467-026-80034-5](https://doi.org/10.1038/s41467-026-80034-5) | 拖动陷阱深度跨越多个数量级看脱陷寿命。调初始亮度与衰减时间常数读出余辉时长，改变 ΔE_ST 观察 RISC 速率与三步量子产率。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/organic-long-persistent-luminescence) |
+| 磁性与自旋电子<br>Magnetism & Spintronics | **几 Å 厚的 BiFeO₃：怎样消除“死层”并长出交替磁性？**<br>*Altermagnetic signatures and topological textures in ultrathin multiferroic BiFeO3* | Geo Fratian et al.<br>Nature Materials<br>2026-10-28<br>[10.1038/s41563-026-02786-1](https://doi.org/10.1038/s41563-026-02786-1) | 切换普通与工程化叠层，看极化随厚度怎样存活。调衬底晶格常数算压应变，按单元面积与厚度估算每比特翻转能量。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/bifeo3-altermagnetic-textures) |
+| 磁性与自旋电子<br>Magnetism & Spintronics | **简单金属 EuSi 里，为什么电子动量相反、自旋也相反？**<br>*Evidence for p-wave magnetism in electronic band structure of metallic EuSi* | Erjian Cheng et al.<br>Nature 659, 947–954<br>2026-11-18<br>[10.1038/s41586-026-11295-9](https://doi.org/10.1038/s41586-026-11295-9) | 在 p 波、d 波与无极化间切换，看 P(k) 是否反号。拖动螺旋匝数与初相位验证净磁化归零，滑动温度对照 33–62 K 与华氏度。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/eusi-p-wave-magnetism) |
+| 磁性与自旋电子<br>Magnetism & Spintronics | **铁磁、反铁磁之外，MnTe 里的“第三种磁性”怎样被 X 射线看见？**<br>*Chiral altermagnon in MnTe* | Daniel Jost et al.<br>Science 394, 541–543<br>2026-10-29<br>[10.1126/science.adv3196](https://doi.org/10.1126/science.adv3196) | 切换铁磁/反铁磁/交替磁，看劈裂随动量方向变化。调手性不对称与误差算所需点数，对照 2024 与 2025 两次测量。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/mnte-chiral-altermagnon) |
+| 光伏材料与能源转换<br>Photovoltaics & Energy Conversion | **伪直接半导体 Bi₂S₃：强吸光与慢复合能兼得吗？**<br>*Delayed electron–hole recombination in a pseudo-direct semiconductor* | Marcello Righetto et al.<br>Nature 659, 76–82<br>2026-10-28<br>[10.1038/s41586-026-11223-x](https://doi.org/10.1038/s41586-026-11223-x) | 调能量差、温度与寿命比，看储库占比与有效寿命。把有效寿命对温度作图观察降温变慢，拖动损失降幅把 75% 换算成速率比与寿命倍数。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/bismuth-sulfide-pseudo-direct) |
+| 电介质储能材料<br>Dielectric Energy Storage | **181.3 J/cm³、91.2% 效率：层状电介质怎样把极化与击穿“解耦”？**<br>*Texture engineering of layered dielectrics via mixed stackings for high-efficiency capacitive energy storage* | Chengzhuan Gong et al.<br>Nature Energy<br>2026-12-02<br>[10.1038/s41560-026-02165-9](https://doi.org/10.1038/s41560-026-02165-9) | 拖动效率 η 看 FOM 曲线并复算 2060。调 εᵣ 反算 181.3 J/cm³ 所需击穿场强，用 RC 模型看放电释放分数。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/dielectric-capacitor-decoupling) |
+| 生物基与结构材料<br>Bio-based & Structural Materials | **转起来培养：细菌长出的纤维素为何更结实、更散热？**<br>*Flow-induced 2D nanomaterials intercalated aligned bacterial cellulose* | M. A. S. R. Saadi et al.<br>Nature Communications 16, 5825<br>2025-07-01（2026-12-17 重新报道）<br>[10.1038/s41467-025-60242-1](https://doi.org/10.1038/s41467-025-60242-1) | 拖动取向效率 η 看强度从随机取向走到 436 MPa。改变 ⟨cos²θ⟩ 看 Hermans 因子，调导热倍数看热点温升降为 1/3。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/bacterial-cellulose-supermaterial) |
+| 生物基与结构材料<br>Bio-based & Structural Materials | **不压也能致密：木材怎样靠化学变透明、变强？**<br>*Chemical Insights Into Wood Self-Densification for the Design of High-Performance Transparent Materials* | Lukas Marcos Celada et al.<br>Advanced Functional Materials e79780<br>2026-11-27<br>[10.1002/adfm.79780](https://doi.org/10.1002/adfm.79780) | 拖动琥珀酰化度看质量增益。调密度与强度对照铝/尼龙/聚丙烯比强度，改变厚度看透光率指数衰减。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/transparent-densified-wood) |
+| 纳米电子与芯片互连<br>Nanoelectronics & Interconnects | **比铜更细却更导电：NbP 纳米带能否改写芯片互连？**<br>*Unconventional resistivity reduction in NbP semimetal nanoribbons* | Haotian Su et al.<br>Nature 659, 979–986<br>2026-11-25<br>[10.1038/s41586-026-11288-8](https://doi.org/10.1038/s41586-026-11288-8) | 拖动宽度滑块对照铜与 NbP 的归一电阻率曲线。调边缘电导比 r 看 6 / 20 / 100 nm 纳米带的边缘导电占比。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/nbp-semimetal-nanoribbons) |
 | 超导与高压物理<br>Superconductivity & High Pressure | **接近 270 K 的超导转变，证据走到了哪一步？**<br>*Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H* | Feng Du et al.<br>Nature 660, 1031–1037<br>2026-12-16<br>[10.1038/s41586-026-11367-w](https://doi.org/10.1038/s41586-026-11367-w) | 改变平均点数，检验零电阻的统计误差。对比 GL 与 WHH 上临界场，按比例画出 0.12 T 周期对应的磁通环。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/lasch-near-room-superconductivity) |
 | 天体物理<br>Astrophysics | **如果地球是一颗系外行星，我们能看出它有海洋吗？**<br>*Spectral observations of Earth as a habitable exoplanet analogue* | A. A. Simon et al.<br>Nature 660, 1007–1011<br>2026-12-16<br>[10.1038/s41586-026-11395-6](https://doi.org/10.1038/s41586-026-11395-6) | 调节相位角，比较 Lambert 与 Henyey–Greenstein 曲线。计算海面反光穿过大气的比例，检查地球何时超出光谱仪视场。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/earth-as-exoplanet) |
 | 化学生物学与荧光成像<br>Chemical Biology & Fluorescence | **近红外染料为什么总是偏暗？把氧原子换个位置就亮了 94 倍**<br>*A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores* | Xinqi Zhou et al.<br>Nature Chemistry<br>2026-12-22<br>[10.1038/s41557-026-02289-1](https://doi.org/10.1038/s41557-026-02289-1) | 切换邻位与对位异构体，复算亮度。用能隙定律演示波长与非辐射衰减的关系，推导量子产率提升的上限。 | [直接进入精讲](https://felixjiashengfu.github.io/paper-explain/#/paper/nir-multiple-resonance-dyes) |
@@ -444,7 +457,7 @@ dsh plugin --profile desktop add github:FelixJiashengFu/paper-explain#path:plugi
 | 命令 Command | 作用 Purpose | 验证内容 Verification Scope |
 | --- | --- | --- |
 | `npm install` | 安装项目依赖 | React 19, Vite 7, KaTeX, Tailwind v4, `@ui-sdk/react` |
-| `npm test` | 运行 Vitest 全量单测 | 72 个测试文件共 486 个测试，覆盖 56 篇单篇精讲与 2 个专题合集的注册、检索、路由、计算及渲染 |
+| `npm test` | 运行 Vitest 全量单测 | 84 个测试文件共 601 个测试，覆盖 68 篇单篇精讲与 2 个专题合集的注册、检索、路由、计算及渲染 |
 | `npm run build` | 类型检查与生产打包 | `tsc -b && vite build`，校验 `import.meta.glob` 类型与按篇拆包产物 |
 | `npm run dev` | 启动本地热更新预览 | 开发环境实时调试与光学效果预览 |
 
