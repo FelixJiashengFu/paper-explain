@@ -13,6 +13,18 @@ describe('Shared study walkthroughs', () => {
     'nir-multiple-resonance-dyes',
     'idpfold2-conformational-ensembles',
     'pull-push-vq',
+    'nbp-semimetal-nanoribbons',
+    'transparent-densified-wood',
+    'bacterial-cellulose-supermaterial',
+    'dielectric-capacitor-decoupling',
+    'bismuth-sulfide-pseudo-direct',
+    'mnte-chiral-altermagnon',
+    'eusi-p-wave-magnetism',
+    'bifeo3-altermagnetic-textures',
+    'organic-long-persistent-luminescence',
+    'pfas-reactive-hydrogen-membrane',
+    'graphene-magnetophotoelectric',
+    'molybdenum-pop-in-recrystallization',
   ])(
     'renders the sections and valid equations in both languages for %s',
     async (slug) => {
