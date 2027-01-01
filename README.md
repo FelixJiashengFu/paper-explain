@@ -16,6 +16,8 @@
   <a href="https://felixjiashengfu.github.io/paper-explain/#/collections"><img src="https://img.shields.io/badge/Collections-2-115e59?style=for-the-badge" alt="2 Collections" /></a>
 </p>
 
+<p align="center"><a href="https://github.com/FelixJiashengFu/paper-explain#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · paper-explain"></a></p>
+
 <p>
   <img src="https://img.shields.io/badge/React-19-087ea4?style=flat-square&logo=react&logoColor=white" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5.8-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />

@@ -1,6 +1,6 @@
 import { chapterHref, filterCatalog } from '@/data/collections'
 import { CollectionCard } from './CollectionCard'
-import { ArrowUpRight, ExternalLink, FolderPlus, Github, Layers, Search, Terminal } from 'lucide-react'
+import { ArrowUpRight, ExternalLink, FolderPlus, Layers, Search, Star, Terminal } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import {
   GlassActionButton,
@@ -163,13 +163,13 @@ export function CollectionHub({ lang, isDark, onOpenPaper, collectionsOnly = fal
                 </GlassDialogContent>
               </GlassDialog>
 
-              <GlassButton asChild size="md" icon={<Github />} iconPosition="start">
+              <GlassButton asChild size="md" icon={<Star aria-hidden="true" />} iconPosition="start">
                 <a
                   href="https://github.com/FelixJiashengFu/paper-explain"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  GitHub Repository
+                  {lang === 'zh' ? '去 GitHub 点星' : 'Star on GitHub'}
                 </a>
               </GlassButton>
             </div>
